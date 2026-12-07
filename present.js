@@ -11,7 +11,8 @@
   const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const BN = 'Anton', BOD = 'Bodoni Moda', TNR = "'Times New Roman', Times, serif", VER = 'Verdana, Geneva, sans-serif',
     TAH = 'Tahoma, Verdana, sans-serif', CN = "'Courier New', Courier, monospace", HN = "'Helvetica Neue', Helvetica, Arial, sans-serif",
-    SCR = 'Mrs Saint Delafield', VT = 'VT';
+    SCR = 'Mrs Saint Delafield', VT = 'VT', SW = 'Sansita Swashed';
+  const star4 = (x, y, r, k = 0.16) => '<path fill="currentColor" d="M' + f1(x) + ',' + f1(y - r) + ' Q' + f1(x + r * k) + ',' + f1(y - r * k) + ' ' + f1(x + r) + ',' + f1(y) + ' Q' + f1(x + r * k) + ',' + f1(y + r * k) + ' ' + f1(x) + ',' + f1(y + r) + ' Q' + f1(x - r * k) + ',' + f1(y + r * k) + ' ' + f1(x - r) + ',' + f1(y) + ' Q' + f1(x - r * k) + ',' + f1(y - r * k) + ' ' + f1(x) + ',' + f1(y - r) + 'Z"/>';
 
   /* ---------- primitives ---------- */
   const T = (t, font, size, extra = '') => '<text font-family="' + font + '" font-size="' + size + '" fill="currentColor" ' + extra + '>' + esc(t) + '</text>';
@@ -144,6 +145,24 @@
         ['Desktop icon', () => { const s = 22, hw = 11 * s, hh = 9 * s; const lab = ct('The Good Years', TAH, 64, { cx: 0, top: hh + 40 }); const p = 14; return bits(HEART, -hw / 2, 0, s) + C(lab.svg) + R(lab.l - p, lab.t - p, lab.w + 2 * p, lab.h + 2 * p, 'class="sh" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="6 6"'); }],
         ['TGY favicon', () => { const c = ct('TGY', TNR, 120, { lx: 0, top: 0, w: 700 }); const s = 4.6, ax = c.r - 40, ay = c.b - 6; return inSquare(c.svg + bits(ARROW, ax, ay, s), { l: c.l, r: Math.max(c.r, ax + 11 * s), t: c.t, b: ay + 19 * s }, 50, 10); }],
       ] },
+    { id: 'CM', name: 'Charm', n: '04', open: 'CM1', concept: 'CM1',
+      stage: (t) => T(t, SW, 170, 'font-weight="900"'),
+      desc: 'Jewellery, lip gloss and keychains: the name as a chrome charm you would hang off a phone or a belly chain. From the latest references.',
+      cap: '<b>The Good Years</b> as a swash script made to be cast in chrome, with a ring to hang it from.',
+      opts: [
+        ['Chrome script', () => { const g = ct('Good Years', SW, 190, { lx: 0, cy: 0, w: 900 }); const th = ct('the', SW, 64, { lx: g.l, top: 0, w: 900 }); const thy = g.t - th.h - 22; return '<g transform="translate(0 ' + f1(thy) + ')">' + th.svg + '</g>' + g.svg + star4(g.r + 16, g.t - 6, 44) + star4(g.r - 36, g.t + 58, 20); }],
+        ['Script stack', () => { const a = ct('Good', SW, 230, { cx: 0, top: 120, w: 900 }); const b = ct('Years', SW, 230, { cx: 30, top: a.b + 10, w: 900 }); const th = ct('the', SW, 80, { lx: a.l, top: 0, w: 900 }); const y0 = a.t - th.h - 26; return '<g transform="translate(0 ' + f1(y0) + ')">' + th.svg + '</g>' + a.svg + b.svg + star4(b.r + 34, a.b, 40); }],
+        ['Belly charm', () => { const c = ct('TGY', SW, 200, { cx: 0, top: 260, w: 900 }); return '<circle cx="0" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="10"/>' + R(-5, 74, 10, 120) + '<circle cx="0" cy="214" r="20" fill="currentColor"/>' + R(-3, 234, 6, 26) + c.svg + star4(c.r + 40, c.t + 30, 30); }],
+        ['Flourish', () => T('The Good Years', 'Ballet', 140) + '<path d="M-40,60 C120,120 300,-10 480,60 S860,120 980,40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M-60,-150 C80,-210 200,-120 120,-90 S-10,-120 60,-170" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'],
+        ['Flourish stack', () => { const a = ct('The Good', 'Ballet', 150, { cx: 0, top: 0 }); const b = ct('Years', 'Ballet', 190, { cx: 40, top: a.b + 20 }); return a.svg + b.svg + '<path d="M' + f1(a.l) + ',' + f1(b.b + 40) + ' C' + f1(a.l + 200) + ',' + f1(b.b + 90) + ' ' + f1(a.r - 200) + ',' + f1(b.b - 10) + ' ' + f1(a.r) + ',' + f1(b.b + 40) + '" fill="none" stroke="currentColor" stroke-width="2.5"/>'; }],
+        ['Sticker', () => { const c = ct('Good Years', 'Shrikhand', 130, { cx: 0, cy: 0 }); const px = 70, py = 46, w = c.w + 2 * px, h = c.h + 2 * py; return '<rect class="sh" x="' + f1(-w / 2) + '" y="' + f1(-h / 2) + '" width="' + f1(w) + '" height="' + f1(h) + '" rx="' + f1(h / 2) + '" fill="none" stroke="currentColor" stroke-width="8"/><rect x="' + f1(-w / 2 - 22) + '" y="' + f1(-h / 2 - 22) + '" width="' + f1(w + 44) + '" height="' + f1(h + 44) + '" rx="' + f1(h / 2 + 22) + '" fill="none" stroke="currentColor" stroke-width="3"/>' + C(c.svg); }],
+        ['Soft serif', () => { const st = 'font-variation-settings:\'SOFT\' 100,\'WONK\' 1'; return '<text font-family="Fraunces" font-size="170" font-weight="900" font-style="italic" fill="currentColor" style="' + st + '">The Good Years</text>'; }],
+        ['808 outline', () => { const t = 'Good Years', id = uid('m'); const front = T(t, 'Shrikhand', 170); return M(id, '<g stroke="#000" stroke-width="18" stroke-linejoin="round">' + front + '</g>') + '<g mask="url(#' + id + ')">' + T(t, 'Shrikhand', 170, 'x="16" y="16" fill="none" stroke="currentColor" stroke-width="4"') + '</g>' + front + star4(-40, -126, 40) + star4(892, 14, 30); }],
+        ['Tall serif', () => '<g transform="scale(1 1.5)">' + T('The Good Years', 'Instrument Serif', 160, 'letter-spacing="-2"') + '</g>'],
+        ['Tall + seal', () => { const a = ct('Good Years', 'Instrument Serif', 160, { cx: 0, top: 0 }); const m = ct('TGY', 'Instrument Serif', 110, { cx: 0, cy: 0 }); const r = Math.hypot(m.w, m.h) / 2 + 26; const yy = a.b * 1.5 + r + 50; return '<g transform="scale(1 1.5)">' + a.svg + '</g><circle class="sh" cx="0" cy="' + f1(yy) + '" r="' + f1(r) + '" fill="none" stroke="currentColor" stroke-width="3"/>' + C('<g transform="translate(0 ' + f1(yy) + ')">' + m.svg + '</g>'); }],
+        ['Grills', () => { let out = '', x = 0; const L = ['T', 'G', 'Y'], w = 150, h = 190, gap = 18; L.forEach((ch, i) => { const cx = x + w / 2; const c = ct(ch, SW, 130, { cx, cy: h / 2, w: 900 }); const id = uid('m'); out += M(id, c.svg) + '<rect class="sh" x="' + x + '" y="0" width="' + w + '" height="' + h + '" rx="34" fill="currentColor" mask="url(#' + id + ')"/>'; x += w + gap; }); return out + star4(-30, -10, 26) + star4(x + 10, h + 10, 26); }],
+        ['Lucky card', () => { const c = ct('Good Years', 'Imperial Script', 120, { cx: 0, cy: 0 }); const hw = c.w / 2 + 150, cy0 = -hw * 0.02; const hp = 'M0,' + f1(hw * 0.95 + cy0) + ' C' + f1(-hw * 1.2) + ',' + f1(hw * 0.2 + cy0) + ' ' + f1(-hw * 0.95) + ',' + f1(-hw * 0.85 + cy0) + ' 0,' + f1(-hw * 0.35 + cy0) + ' C' + f1(hw * 0.95) + ',' + f1(-hw * 0.85 + cy0) + ' ' + f1(hw * 1.2) + ',' + f1(hw * 0.2 + cy0) + ' 0,' + f1(hw * 0.95 + cy0) + 'Z'; return '<path class="sh" d="' + hp + '" fill="none" stroke="currentColor" stroke-width="4"/>' + C(c.svg); }],
+      ] },
   ];
   const R3 = [['D1', 'Ring tag'], ['D5', 'Swash tail'], ['F1', 'Signature'], ['F4', 'Runway'], ['G3', 'Gothic caps'], ['G4', 'Stacked crest'], ['B4', 'Solid over line'], ['A5', 'Stacked console']];
 
@@ -241,11 +260,11 @@
     S.push('<section class="s open">' + hdr + '<div class="name">' + r.n + '<br>' + r.name + '</div><div class="hero" data-logo="' + r.open + '" style="color:#fff"></div><p class="desc">' + r.desc + '</p><div class="num">' + r.n + '</div></section>');
     S.push('<section class="s w concept"><div class="lbl">Logo<br>Concept</div>' + side + '<div class="hero" data-logo="' + r.concept + '"></div><p class="cap">' + r.cap + '</p>' + ftr() + '</section>');
     S.push('<section class="s w xp"><div class="lbl">Logo<br>Exploration 1–8</div>' + side + half(0, 8) + ftr() + '</section>');
-    S.push('<section class="s w xp"><div class="lbl">Logo<br>Exploration 9–16 · new</div>' + side + half(8, 16) + ftr() + '</section>');
+    S.push('<section class="s w xp"><div class="lbl">Logo<br>Exploration ' + (r.opts.length > 12 ? '9–16' : '9–12') + '</div>' + side + half(8, 16) + ftr() + '</section>');
     S.push('<section class="s pairs"><div class="two"><div class="wh" data-logo="' + r.open + '"></div><div class="bk" data-logo="' + r.open + '"></div></div><div class="lbl">Logo<br>Black and white</div></section>');
     S.push('<section class="s sys">' + hdr + '<div class="lbl">' + r.name + '<br>As a system</div><div class="stages">' + ['Pop Royalty', 'The Rave', 'Studio 54', 'Alt Nation'].map((t) => '<div><div class="st" data-stage="' + r.id + '|' + t + '"></div><span>Stage</span></div>').join('') + '</div></section>');
-    S.push('<section class="s">' + hdr + '<div class="lbl">' + r.name + '<br>In the world</div><div class="mk3">' + MOCK[r.id].join('') + '</div></section>');
-    S.push('<section class="s">' + hdr + '<div class="lbl">' + r.name + '<br>Out at scale</div><div class="mk3 ' + ({ TB: 'two', AN: 'half', DU: 'wide1' })[r.id] + '">' + BEST[r.id].join('') + '</div></section>');
+    if (MOCK[r.id]) S.push('<section class="s">' + hdr + '<div class="lbl">' + r.name + '<br>In the world</div><div class="mk3">' + MOCK[r.id].join('') + '</div></section>');
+    if (BEST[r.id]) S.push('<section class="s">' + hdr + '<div class="lbl">' + r.name + '<br>Out at scale</div><div class="mk3 ' + ({ TB: 'two', AN: 'half', DU: 'wide1' })[r.id] + '">' + BEST[r.id].join('') + '</div></section>');
   });
   S.push('<section class="s">' + hdr + '<div class="lbl">Y2K objects<br>In the world</div><div class="mk3">' + OBJECTS.join('') + '</div></section>');
   S.push('<section class="s">' + hdr + '<div class="lbl">Merch<br>In the world</div><div class="mk3 half">' + MERCH.join('') + '</div></section>');
@@ -321,7 +340,7 @@
     document.querySelectorAll('[data-stage] svg.mk').forEach((s) => fit(s, 0.02));
     document.querySelectorAll('.frame[data-ph]').forEach(place);
   }
-  const FONTS = ['400 20px "Anton"', 'italic 800 20px "Bodoni Moda"', 'italic 900 20px "Bodoni Moda"', 'italic 400 20px "Bodoni Moda"', 'italic 700 20px "Bodoni Moda"', '500 20px "Bodoni Moda"', '900 20px "Bodoni Moda"', '400 20px "Six Caps"', '400 20px "VT"', '400 20px "Mrs Saint Delafield"'];
+  const FONTS = ['900 20px "Sansita Swashed"', '400 20px "Ballet"', '400 20px "Shrikhand"', '400 20px "Instrument Serif"', '400 20px "Imperial Script"', 'italic 900 20px "Fraunces"', '400 20px "Anton"', 'italic 800 20px "Bodoni Moda"', 'italic 900 20px "Bodoni Moda"', 'italic 400 20px "Bodoni Moda"', 'italic 700 20px "Bodoni Moda"', '500 20px "Bodoni Moda"', '900 20px "Bodoni Moda"', '400 20px "Six Caps"', '400 20px "VT"', '400 20px "Mrs Saint Delafield"'];
   const ready = () => (document.fonts ? document.fonts.ready.then(() => Promise.all(FONTS.map((f) => document.fonts.load(f).catch(() => 0)))) : Promise.resolve());
   function boot() {
     const deck = document.getElementById('deck'); if (!deck) return;

@@ -3,20 +3,357 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="The Good Years: logo exploration for RASA by RemotoLabs.">
-<title>The Good Years — Logo exploration</title>
+<title>The Good Years — Round 1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Six+Caps&family=Anton&family=Michroma&family=Racing+Sans+One&family=Yellowtail&family=Mrs+Saint+Delafield&family=Ballet&family=Grenze+Gotisch:wght@900&family=UnifrakturCook:wght@700&family=Unbounded:wght@900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="present.css">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jacquard+24&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Krona+One&family=Unbounded:wght@900&family=Racing+Sans+One&family=Kaushan+Script&family=Yellowtail&family=Dela+Gothic+One&family=Bagel+Fat+One&family=Mrs+Saint+Delafield&family=Pinyon+Script&family=Herr+Von+Muellerhoff&family=Ballet&family=Corinthia:wght@700&family=UnifrakturMaguntia&family=Pirata+One&family=Grenze+Gotisch:wght@900&family=UnifrakturCook:wght@700&family=New+Rocker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="round3.css">
 <style>
-/* round3.js renders the "still in play" marks; it expects these */
+@font-face{font-family:"BN Exp";src:url(fonts/BaseNeue-ExpandedBlackOblique.ttf)}
+@font-face{font-family:"BN SuperCond";src:url(fonts/BaseNeue-SuperCondensedBlack.ttf)}
+@font-face{font-family:"Discopia";src:url("fonts/Discopia Regular.ttf")}
+@font-face{font-family:"VT";src:url(fonts/VT323-Regular.ttf)}
+:root{--bg:#0b0b0b;--ink:#efeee9;--dim:#8d8c86;--line:#262624;--pink:#ff2e93;--g:clamp(16px,3.2vw,64px)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.05vw,19px)/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:hidden}
+.wrap{padding:0 var(--g)}
+.k{font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+header{padding:clamp(40px,7vw,120px) 0 clamp(28px,4vw,64px);border-bottom:1px solid var(--line)}
+h1{font:italic 800 clamp(44px,9vw,170px)/.9 "Bodoni Moda",serif;letter-spacing:-.03em;margin:.18em 0 .22em}
+h1 em{color:var(--pink);font-style:italic}
+.lede{max-width:46em;color:#cfcec8}
+section{padding:clamp(36px,5vw,88px) 0;border-bottom:1px solid var(--line)}
+h2{font:italic 700 clamp(30px,4.4vw,76px)/1 "Bodoni Moda",serif;letter-spacing:-.02em;margin:.15em 0 .35em}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);margin:28px 0 36px}
+.rules div{background:var(--bg);padding:18px 18px 22px 0}
+.rules b{display:block;font-weight:600;margin-bottom:4px}
+.rules span{color:var(--dim)}
+.boards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g)}
+.board .k{display:block;margin-bottom:10px}
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.pics img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#161616}
+.board.out img{filter:grayscale(1) contrast(.9);opacity:.55}
+.route-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--g);align-items:end;margin-bottom:22px}
+.route-head p{color:#cfcec8;max-width:40em}
+.from{display:flex;gap:6px;margin-top:12px}
+.from img{height:64px;display:block}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.t{position:relative;container-type:inline-size;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden;--tb:#fff;--tc:#0b0b0b;background:var(--tb);color:var(--tc)}
+.t.d{--tb:#000;--tc:#fff;outline:1px solid var(--line);outline-offset:-1px}
+.t.w2{grid-column:span 2;aspect-ratio:2/1}
+.t .cap{position:absolute;left:10px;bottom:8px;font:400 10px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.45}
+.stages{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;margin-top:16px;color:var(--dim)}
+.stages span{color:var(--ink)}
+/* 1 Blade */
+.blade .wm{font-family:"BN Exp";font-size:7.2cqw;letter-spacing:-.045em;text-transform:lowercase;position:relative;display:inline-block;line-height:1;white-space:nowrap}
+.blade .wm::after{content:"";position:absolute;left:-4%;right:-4%;top:47%;height:.05em;background:var(--tb);transform:skewX(-14deg)}
+.blade .wm::before{content:"";position:absolute;left:10%;right:-8%;bottom:-.2em;height:.13em;background:currentColor;clip-path:polygon(0 42%,100% 0,97% 100%,0 60%)}
+.blade .st{font-size:15cqw;line-height:.86;text-align:left;white-space:normal}
+.blade .st small{display:block;font-size:.34em;letter-spacing:.02em;margin-bottom:.25em}
+.blade .st::before{right:-10%;left:0}
+.orbit{width:78%}
+.orbit text{font-family:"Discopia";font-size:54px}
+/* 2 Tabloid */
+.tab .wm{font-family:"BN SuperCond";font-size:25cqw;line-height:.8;text-transform:uppercase;letter-spacing:-.01em;display:flex;align-items:flex-end;gap:.08em;white-space:nowrap}
+.tab .wm i{font-style:normal;font-size:.3em;line-height:.85;writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.04em}
+.tab .glit{background:url(assets/glitter.jpg) center/cover;-webkit-background-clip:text;background-clip:text;color:transparent;filter:hue-rotate(-32deg) contrast(1.2) saturate(1.35)}
+.tab .st{font-family:"BN SuperCond";text-transform:uppercase;font-size:41cqw;line-height:.78;text-align:center}
+.tab .st small{display:block;font:700 2.6cqw/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.3em;margin-bottom:2.4cqw}
+.tab .st u{display:block;text-decoration:none;font:700 2.6cqw/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.3em;margin-top:3.4cqw}
+.tab .box{background:var(--tc);color:var(--tb);font-family:"BN SuperCond";font-size:44cqw;line-height:.8;padding:.12em .1em .06em;letter-spacing:-.01em}
+/* 3 Bling */
+.bling .wm{font-family:"Jacquard 24";font-size:13cqw;line-height:1;white-space:nowrap}
+.bling .st{font-family:"Jacquard 24";font-size:30cqw;line-height:.8;text-align:center}
+.bling .st small{display:block;font-size:.42em}
+.chain{width:82%}
+.chain text{font-family:"Jacquard 24";font-size:58px}
+/* 4 Angel */
+.angel .wm{font:italic 800 13.4cqw/1 "Bodoni Moda",serif;letter-spacing:-.035em;white-space:nowrap}
+.angel .wm small{font:500 .2em/1 "Bodoni Moda",serif;font-style:normal;letter-spacing:.5em;text-transform:uppercase;vertical-align:.9em;margin-right:.4em}
+.angel .st{font:500 7.4cqw/1.5 "Bodoni Moda",serif;letter-spacing:.42em;text-transform:uppercase;text-align:center;padding-left:.42em}
+.angel .st hr{border:0;border-top:1px solid currentColor;width:34%;margin:3cqw auto}
+.angel .mono{font:italic 800 46cqw/1 "Bodoni Moda",serif;letter-spacing:-.2em;padding-right:.2em}
+/* 5 Dial-up */
+.dial .wm{font:700 11.5cqw/1 "Times New Roman",Times,serif;text-decoration:underline;text-decoration-thickness:.045em;text-underline-offset:.1em;white-space:nowrap;position:relative}
+.dial .t:not(.d) .wm{color:#0000ee}
+.dial .cur{position:absolute;width:5.2cqw;right:19%;top:57%}
+.dial .win{width:84%;border:1px solid currentColor;font-family:"VT";font-size:9cqw;line-height:1}
+.dial .win b{display:flex;justify-content:space-between;font-weight:400;background:var(--tc);color:var(--tb);padding:.12em .3em;font-size:.62em}
+.dial .win p{padding:.55em .3em .6em;text-align:center}
+.dial .ico{width:46%;aspect-ratio:1;border:1px solid currentColor;display:grid;place-items:center;font-family:"VT";font-size:22cqw;line-height:1;position:relative}
+.dial .ico svg{position:absolute;width:26%;right:-14%;bottom:-16%}
+footer{padding:clamp(36px,5vw,88px) 0 clamp(60px,8vw,140px)}
+footer ol{padding-left:1.2em;max-width:44em;color:#cfcec8}
+footer li{margin:.4em 0}
+@media(max-width:820px){
+ .rules{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .boards,.route-head{grid-template-columns:minmax(0,1fr)}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Round 2 */
+.rtag{display:inline-block;background:var(--pink);color:#000;font-size:.72em;letter-spacing:.14em;text-transform:uppercase;padding:.4em .75em;font-weight:600}
+.r2 .lede{margin-bottom:28px}
+.r2 h3{font:italic 700 clamp(22px,2.4vw,40px)/1 "Bodoni Moda",serif;margin:clamp(28px,4vw,60px) 0 14px}
+.hero{background:#000;outline:1px solid var(--line);outline-offset:-1px;display:grid;place-items:center;padding:clamp(36px,8vw,150px) 6%;margin-bottom:6px}
+.hero img{width:100%;max-width:1500px;display:block}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.c{position:relative;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden;background:#fff;color:#0b0b0b}
+.c img.l{width:78%;display:block;position:relative}
+.c img.s{width:46%}
+.c.k{background:#000;color:#fff;outline:1px solid var(--line);outline-offset:-1px}
+.c.k img.flat{filter:invert(1)}
+.c.p{background:var(--pink)}
+.c.ph{background:#000 center/cover;color:#fff}
+.c.ph::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.c.ph img.l{width:90%}
+.c.w2{grid-column:span 2;aspect-ratio:2/1}
+.c .cap{position:absolute;left:10px;bottom:8px;font:400 10px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.5}
+.lock{display:flex;flex-direction:column;align-items:center;gap:22px;width:64%}
+.lock img{display:block;width:100%}
+.lock img.o{width:30%}
+.next{columns:2;column-gap:var(--g);max-width:70em;color:#cfcec8;padding-left:1.2em;margin-top:8px}
+.next li{margin:0 0 .5em;break-inside:avoid}
+@media(max-width:820px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.next{columns:1}.lock{width:80%}}
 </style>
 </head>
 <body>
-<main id="deck" aria-label="The Good Years logo presentation"></main>
-<script src="present.js"></script>
+<div class="wrap">
+
+<header>
+  <div class="k">RASA × Remoto · The Good Years · Logo development · latest round first</div>
+  <h1>The Good <em>Years</em></h1>
+  <p class="lede">A festival identity that should feel seductive, glamorous and a little chaotic: early-2000s internet and fashion culture, for women who were there. The newest round is at the top; earlier rounds stay below.</p>
+</header>
+
+<section class="r3">
+  <span class="rtag">Round 3 · 18 Nov 2026</span>
+  <h2>Back to the references</h2>
+  <p class="lede">Round 2 stayed too close to what came before, and the chrome got ahead of the letters. So this round steps back: only black and white, only the wordmark, and every idea traced to something in the references.</p>
+  <div class="heard">
+    <div><b>What we heard</b><span>Too close to earlier rounds. Pull back the chrome.</span></div>
+    <div><b>What changes</b><span>Seven lettering languages taken from the refs and the brief, six options each.</span></div>
+    <div><b>How to read it</b><span>Every option sits on white and on black. No colour, no effects, so only the shape is judged.</span></div>
+    <div><b>What we need back</b><span>Two or three codes you like (for example C2, F1, G3). We refine those.</span></div>
+  </div>
+
+  <h3 class="ch"><span>01</span>Seven languages, forty-two wordmarks</h3>
+  <div id="explore"></div>
+
+  <h3 class="ch"><span>02</span>Our shortlist</h3>
+  <p class="lede">If we had to choose today, these four carry the brief best: grown-up, a little dangerous, and clearly from the years the audience lived through.</p>
+  <div class="short">
+    <figure><div class="pair"><div class="pn w" data-mark="F1"></div><div class="pn b" data-mark="F1"></div></div><figcaption><b>F1 Signature</b> The most direct answer to "sexy, women who were there": the name signed like a celebrity on a photo. Works tiny, on skin, on a flash portrait.</figcaption></figure>
+    <figure><div class="pair"><div class="pn w" data-mark="C5"></div><div class="pn b" data-mark="C5"></div></div><figcaption><b>C5 Stacked sigil</b> The client refs' poster type, made ownable: tall, sharp, stacked. The falling spike gives it danger without decoration.</figcaption></figure>
+    <figure><div class="pair"><div class="pn w" data-mark="E3"></div><div class="pn b" data-mark="E3"></div></div><figcaption><b>E3 Poured shape</b> A shape, not just a word: it can be cropped, filled with photos or scaled across a wall and still read as ours.</figcaption></figure>
+    <figure><div class="pair"><div class="pn w" data-mark="G4"></div><div class="pn b" data-mark="G4"></div></div><figcaption><b>G4 Stacked crest</b> Trashy luxury done straight: the gothic of the Juicy years, clean enough for a perfume bottle.</figcaption></figure>
+  </div>
+
+  <h3 class="ch"><span>03</span>In the world</h3>
+  <p class="lede">The shortlist on 2000s images, still in black and white. Photos are placeholders from the reference folder, only to judge scale and attitude.</p>
+  <div class="mocks">
+    <figure class="mk-cover"><div class="ph" style="background-image:url(assets/photos/jb.jpg)"></div><div class="mast" data-mark="C2"></div><div class="lines"><span>RASA presents</span><span>2000s nostalgia festival</span></div><figcaption>Magazine cover · C2</figcaption></figure>
+    <figure class="mk-poster"><div class="ph" style="background-image:url(assets/photos/ref14.jpg)"></div><div class="top" data-mark="E3"></div><div class="foot"><span>RASA presents</span><span>One night only</span></div><figcaption>Street poster · E3</figcaption></figure>
+    <figure class="mk-pola"><div class="pola"><div class="pic"><img src="assets/photos/couple.png" alt=""></div><div class="sig" data-mark="F1"></div></div><figcaption>Polaroid signed · F1</figcaption></figure>
+    <figure class="mk-cd"><div class="disc"><img src="assets/photos/cd.png" alt=""><div class="print" data-mark="G4"></div></div><figcaption>Mix CD · G4</figcaption></figure>
+    <figure class="mk-ig"><div class="ig">
+      <div class="t ph" style="background-image:url(assets/photos/bbphone.jpg);background-position:50% 45%;background-size:140%"></div>
+      <div class="t k"><div class="lg" data-mark="C5"></div></div>
+      <div class="t ph" style="background-image:url(assets/photos/gamepad.png);background-position:50% 40%"></div>
+      <div class="t w"><div class="lg" data-mark="G3"></div></div>
+      <div class="t ph" style="background-image:url(assets/photos/sony.jpg);background-position:50% 12%;background-size:160%"><div class="lg" data-mark="E1"></div></div>
+      <div class="t k"><div class="lg" data-mark="D1"></div></div>
+      <div class="t ph" style="background-image:url(assets/photos/ref2.jpg);background-position:30% 80%;background-size:170%"></div>
+      <div class="t w"><div class="lg" data-mark="B4"></div></div>
+      <div class="t ph" style="background-image:url(assets/photos/ref13.jpg);background-position:70% 82%;background-size:175%"><div class="lg" data-mark="A5"></div></div>
+    </div><figcaption>Instagram grid · mixed</figcaption></figure>
+    <figure class="mk-sign"><div class="ph" style="background-image:url(assets/photos/ref11.jpg)"></div><div class="sg" data-mark="F3"></div><figcaption>Signed flash portrait · F3</figcaption></figure>
+  </div>
+
+  <h3 class="ch"><span>04</span>The TGY mark</h3>
+  <p class="lede">The short mark, one per language. Each is centred on the letters' actual ink rather than on the font's box, which is what pushed TGY off-centre inside its ring before.</p>
+  <div id="tgy" class="xgrid"></div>
+
+  <h3 class="ch"><span>05</span>What we need back</h3>
+  <ol class="next">
+    <li>Two or three codes you like, from anywhere on this page (for example F1, C5, E3).</li>
+    <li>We redraw those as clean vectors and push each one further: weight, spacing, a custom letter or two, its TGY partner.</li>
+    <li>Then one final logo, locked in black and white, before colour, chrome or the new presentation.</li>
+  </ol>
+</section>
+
+
+<section class="r2">
+  <span class="rtag">Round 2 · 18 Nov 2026</span>
+  <h2>Angel and Blade, in chrome</h2>
+  <p class="lede">Two routes were picked from Round 1. Both are now drawn as outlines (no live fonts) and rendered as real 3D chrome from those exact shapes, in silver and in pink. Each is shown flat on white, black and pink, then in chrome over a texture.</p>
+
+  <div class="hero"><img src="assets/chrome/angel-wordmark.png" alt="The Good Years, Angel wordmark in silver chrome"></div>
+  <div class="g4">
+    <div class="c"><img class="l" src="assets/logos/angel-wordmark.svg" alt=""><span class="cap">Angel · primary</span></div>
+    <div class="c k"><img class="l s flat" src="assets/logos/angel-stacked.svg" alt=""><span class="cap">Angel · secondary</span></div>
+    <div class="c p"><img class="l" src="assets/logos/angel-wordmark.svg" alt=""><span class="cap">On pink</span></div>
+    <div class="c ph" style="background-image:url(assets/tex/t1.jpg)"><img class="l" src="assets/chrome/angel-wordmark.png" alt=""><span class="cap">Chrome on fur</span></div>
+  </div>
+
+  <h3>Blade</h3>
+  <div class="hero"><img src="assets/chrome/blade-primary-pink.png" alt="the good years, Blade wordmark in pink chrome"></div>
+  <div class="g4">
+    <div class="c"><img class="l" src="assets/logos/blade-primary.svg" alt=""><span class="cap">Blade · primary</span></div>
+    <div class="c k"><img class="l s flat" src="assets/logos/blade-stacked.svg" alt="" style="width:56%"><span class="cap">Blade · secondary</span></div>
+    <div class="c p"><img class="l" src="assets/logos/blade-primary.svg" alt=""><span class="cap">On pink</span></div>
+    <div class="c ph" style="background-image:url(assets/tex/t2.jpg)"><img class="l" src="assets/chrome/blade-primary.png" alt=""><span class="cap">Chrome on glitter</span></div>
+  </div>
+
+  <h3>TGY, the short mark</h3>
+  <div class="g4">
+    <div class="c k"><img class="l" src="assets/chrome/tgy-letters.png" alt=""><span class="cap">Orbit · silver</span></div>
+    <div class="c k"><img class="l" src="assets/chrome/tgy-letters-pink.png" alt=""><span class="cap">Orbit · pink</span></div>
+    <div class="c k"><img class="l" src="assets/chrome/angel-tgy.png" alt="" style="width:70%"><span class="cap">Monogram · silver</span></div>
+    <div class="c k"><img class="l" src="assets/chrome/angel-tgy-pink.png" alt="" style="width:70%"><span class="cap">Monogram · pink</span></div>
+  </div>
+
+  <h3>Recommended pairing</h3>
+  <div class="g4">
+    <div class="c k w2"><div class="lock"><img src="assets/chrome/angel-wordmark-pink.png" alt=""><img class="o" src="assets/chrome/tgy-letters.png" alt=""></div><span class="cap">Angel wordmark + orbit symbol</span></div>
+    <div class="c w2"><div class="lock"><img src="assets/logos/angel-wordmark.svg" alt=""><img class="o" src="assets/logos/tgy-orbit.svg" alt=""></div><span class="cap">Same pairing, flat</span></div>
+  </div>
+
+  <h3>Still to do</h3>
+  <ol class="next">
+    <li>Choose one wordmark (Angel or Blade) and one TGY (orbit or monogram).</li>
+    <li>Mockups where the brand lives: CD case, LED wall, wristband, poster, post. These need blank photos to place the logo on.</li>
+    <li>Photography direction: flash portraits to replace the textures used here.</li>
+    <li>Final vector files with smooth curves, and a font licence check for Blade and the orbit TGY.</li>
+  </ol>
+</section>
+
+<section>
+  <span class="k">Round 1 · 18 Nov 2026 · kept for reference</span>
+  <h2>Five flat routes</h2>
+  <p class="lede">Everything in this round is flat, black and white, so the choice is made on the letters. Angel and Blade were picked.</p>
+</section>
+
+
+<section>
+  <div class="k">00 · The look we are designing for</div>
+  <h2>Fashion magazine, CD sleeve, 3 a.m. chat window</h2>
+  <div class="rules">
+    <div><b>People are the hero</b><span>Flash, skin, gloss, eye contact. Objects stay in the background.</span></div>
+    <div><b>Chrome, black, one loud colour</b><span>Hot pink does the shouting. Everything else is metal and night.</span></div>
+    <div><b>One big gesture, tiny technical type</b><span>A huge logo next to credits the size of a CD booklet.</span></div>
+    <div><b>Grown-up, on purpose</b><span>Paparazzi, runway and nightlife. Sexy with an edge.</span></div>
+    <div><b>Left behind</b><span>Cartoon gadgets, sticker outlines, stars, candy gradients, checkerboards.</span></div>
+    <div><b>80s and 90s live inside</b><span>They show up as stages and rooms, dressed in the same skin.</span></div>
+  </div>
+  <div class="boards">
+    <div class="board">
+      <span class="k">Your references</span>
+      <div class="pics">
+        <img src="assets/refs/r3.jpg" alt=""><img src="assets/refs/r4.jpg" alt=""><img src="assets/refs/r6.jpg" alt=""><img src="assets/refs/r2.jpg" alt="">
+        <img src="assets/refs/r11.jpg" alt=""><img src="assets/refs/r9.jpg" alt=""><img src="assets/refs/r12.jpg" alt=""><img src="assets/refs/r14.jpg" alt="">
+      </div>
+    </div>
+    <div class="board out">
+      <span class="k">Earlier rounds, set aside</span>
+      <div class="pics">
+        <img src="assets/rejected/j1.jpg" alt=""><img src="assets/rejected/j2.jpg" alt=""><img src="assets/rejected/j4.jpg" alt=""><img src="assets/rejected/j5.jpg" alt="">
+        <img src="assets/rejected/j6.jpg" alt=""><img src="assets/rejected/j12.jpg" alt=""><img src="assets/rejected/j3.jpg" alt=""><img src="assets/rejected/j11.jpg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blade">
+  <div class="route-head">
+    <div><div class="k">Route 01</div><h2>Blade</h2></div>
+    <div><p>The June chrome wordmark, redrawn so it reads at a glance: a fast italic with one cut through it and a blade underneath. TGY rides inside an orbit. Built to take liquid chrome next.</p>
+      <div class="from"><img src="assets/rejected/j15.jpg" alt=""><img src="assets/rejected/j17.jpg" alt=""></div></div>
+  </div>
+  <div class="tiles">
+    <div class="t w2"><span class="wm">the good years</span><span class="cap">Primary</span></div>
+    <div class="t w2 d"><span class="wm">the good years</span><span class="cap">Primary</span></div>
+    <div class="t"><span class="wm st"><small>the</small>good<br>years</span><span class="cap">Secondary</span></div>
+    <div class="t d"><span class="wm st"><small>the</small>good<br>years</span><span class="cap">Secondary</span></div>
+    <div class="t"><svg class="orbit" viewBox="0 0 220 130"><g fill="none" stroke="currentColor" transform="rotate(-9 110 65)"><ellipse cx="110" cy="65" rx="102" ry="34" stroke-width="5" stroke-dasharray="330 110" stroke-dashoffset="-40"/><ellipse cx="110" cy="65" rx="94" ry="27" stroke-width="1.5" stroke-dasharray="120 300" stroke-dashoffset="-250"/></g><text x="110" y="83" text-anchor="middle" fill="currentColor">TGY</text></svg><span class="cap">Symbol</span></div>
+    <div class="t d"><svg class="orbit" viewBox="0 0 220 130"><g fill="none" stroke="currentColor" transform="rotate(-9 110 65)"><ellipse cx="110" cy="65" rx="102" ry="34" stroke-width="5" stroke-dasharray="330 110" stroke-dashoffset="-40"/><ellipse cx="110" cy="65" rx="94" ry="27" stroke-width="1.5" stroke-dasharray="120 300" stroke-dashoffset="-250"/></g><text x="110" y="83" text-anchor="middle" fill="currentColor">TGY</text></svg><span class="cap">Symbol</span></div>
+  </div>
+  <div class="stages"><span class="k">Stages in this skin</span><span style="font-family:'BN Exp';text-transform:lowercase">studio 54</span><span style="font-family:'BN Exp';text-transform:lowercase">the rave</span><span style="font-family:'BN Exp';text-transform:lowercase">pop royalty</span></div>
+</section>
+
+<section class="tab">
+  <div class="route-head">
+    <div><div class="k">Route 02</div><h2>Tabloid</h2></div>
+    <div><p>A magazine masthead from the paparazzi years: tall, tight, loud. The letters are windows, so glitter, flash photos or a face can sit inside them. TGY becomes the block in the corner of the cover.</p></div>
+  </div>
+  <div class="tiles">
+    <div class="t w2"><span class="wm"><i>The</i>Good Years</span><span class="cap">Primary</span></div>
+    <div class="t w2 d"><span class="wm glit"><i>The</i>Good Years</span><span class="cap" style="color:#fff">Primary, filled</span></div>
+    <div class="t"><span class="st"><small>The</small>Good<br>Years<u>Issue 01</u></span><span class="cap">Secondary</span></div>
+    <div class="t d"><span class="st"><small>The</small>Good<br>Years<u>Issue 01</u></span><span class="cap">Secondary</span></div>
+    <div class="t"><span class="box">TGY</span><span class="cap">Symbol</span></div>
+    <div class="t d"><span class="box">TGY</span><span class="cap">Symbol</span></div>
+  </div>
+  <div class="stages"><span class="k">Stages in this skin</span><span style="font-family:'BN SuperCond';text-transform:uppercase;font-size:1.5em">Studio 54</span><span style="font-family:'BN SuperCond';text-transform:uppercase;font-size:1.5em">The Rave</span><span style="font-family:'BN SuperCond';text-transform:uppercase;font-size:1.5em">Pop Royalty</span></div>
+</section>
+
+<section class="bling">
+  <div class="route-head">
+    <div><div class="k">Route 03</div><h2>Bling</h2></div>
+    <div><p>Gothic lettering set stone by stone, like a name plate or the back of a velour tracksuit. Trashy luxury, worn with a straight face. TGY hangs from a chain.</p></div>
+  </div>
+  <div class="tiles">
+    <div class="t w2"><span class="wm">The Good Years</span><span class="cap">Primary</span></div>
+    <div class="t w2 d"><span class="wm">The Good Years</span><span class="cap">Primary</span></div>
+    <div class="t"><span class="st"><small>The</small>Good<br>Years</span><span class="cap">Secondary</span></div>
+    <div class="t d"><span class="st"><small>The</small>Good<br>Years</span><span class="cap">Secondary</span></div>
+    <div class="t"><svg class="chain" viewBox="0 0 220 170"><path d="M8 6 Q110 96 212 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 9"/><text x="110" y="128" text-anchor="middle" fill="currentColor">TGY</text></svg><span class="cap">Symbol</span></div>
+    <div class="t d"><svg class="chain" viewBox="0 0 220 170"><path d="M8 6 Q110 96 212 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 9"/><text x="110" y="128" text-anchor="middle" fill="currentColor">TGY</text></svg><span class="cap">Symbol</span></div>
+  </div>
+  <div class="stages"><span class="k">Stages in this skin</span><span style="font-family:'Jacquard 24';font-size:1.6em">Studio 54</span><span style="font-family:'Jacquard 24';font-size:1.6em">The Rave</span><span style="font-family:'Jacquard 24';font-size:1.6em">Pop Royalty</span></div>
+</section>
+
+<section class="angel">
+  <div class="route-head">
+    <div><div class="k">Route 04</div><h2>Angel</h2></div>
+    <div><p>A fashion-house signature: razor-thin and heavy strokes in one italic, the way lingerie and perfume ads were lettered. The quietest route, and the one that looks most expensive in chrome.</p></div>
+  </div>
+  <div class="tiles">
+    <div class="t w2"><span class="wm"><small>The</small>Good Years</span><span class="cap">Primary</span></div>
+    <div class="t w2 d"><span class="wm"><small>The</small>Good Years</span><span class="cap">Primary</span></div>
+    <div class="t"><span class="st">The<hr>Good<br>Years</span><span class="cap">Secondary</span></div>
+    <div class="t d"><span class="st">The<hr>Good<br>Years</span><span class="cap">Secondary</span></div>
+    <div class="t"><span class="mono">TGY</span><span class="cap">Symbol</span></div>
+    <div class="t d"><span class="mono">TGY</span><span class="cap">Symbol</span></div>
+  </div>
+  <div class="stages"><span class="k">Stages in this skin</span><span style="font:italic 700 1.5em 'Bodoni Moda',serif">Studio 54</span><span style="font:italic 700 1.5em 'Bodoni Moda',serif">The Rave</span><span style="font:italic 700 1.5em 'Bodoni Moda',serif">Pop Royalty</span></div>
+</section>
+
+<section class="dial">
+  <div class="route-head">
+    <div><div class="k">Route 05</div><h2>Dial-up</h2></div>
+    <div><p>The name as a link you should not click at 3 a.m. Default browser type, underlined, with the cursor already on it. The only route where the colour is part of the logo: unvisited-link blue.</p></div>
+  </div>
+  <div class="tiles">
+    <div class="t w2"><span class="wm">The Good Years</span><svg class="cur" viewBox="0 0 12 19"><path d="M1 1v14l3.4-3.2 2.3 5.6 2.2-.9-2.3-5.5H11z" fill="#fff" stroke="#000" stroke-width="1"/></svg><span class="cap">Primary</span></div>
+    <div class="t w2 d"><span class="wm">The Good Years</span><svg class="cur" viewBox="0 0 12 19"><path d="M1 1v14l3.4-3.2 2.3 5.6 2.2-.9-2.3-5.5H11z" fill="#000" stroke="#fff" stroke-width="1"/></svg><span class="cap">Primary</span></div>
+    <div class="t"><div class="win"><b><span>the_good_years</span><span>_ □ ×</span></b><p>The Good Years</p></div><span class="cap">Secondary</span></div>
+    <div class="t d"><div class="win"><b><span>the_good_years</span><span>_ □ ×</span></b><p>The Good Years</p></div><span class="cap">Secondary</span></div>
+    <div class="t"><div class="ico">TGY<svg viewBox="0 0 12 19"><path d="M1 1v14l3.4-3.2 2.3 5.6 2.2-.9-2.3-5.5H11z" fill="#fff" stroke="#000" stroke-width="1"/></svg></div><span class="cap">Symbol</span></div>
+    <div class="t d"><div class="ico">TGY<svg viewBox="0 0 12 19"><path d="M1 1v14l3.4-3.2 2.3 5.6 2.2-.9-2.3-5.5H11z" fill="#000" stroke="#fff" stroke-width="1"/></svg></div><span class="cap">Symbol</span></div>
+  </div>
+  <div class="stages"><span class="k">Stages in this skin</span><span style="font:700 1.3em 'Times New Roman',serif;text-decoration:underline">Studio 54</span><span style="font:700 1.3em 'Times New Roman',serif;text-decoration:underline">The Rave</span><span style="font:700 1.3em 'Times New Roman',serif;text-decoration:underline">Pop Royalty</span></div>
+</section>
+
+<footer>
+  <div class="k">Outcome of Round 1</div>
+  <h2>Picked: Angel and Blade</h2>
+  <p class="lede">Both continue in Round 2 at the top of this page.</p>
+</footer>
+
+</div>
 <script src="round3.js"></script>
 </body>
 </html>
