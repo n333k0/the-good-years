@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Good Years · What did we just dance to??</title>
+<meta name="description" content="One route taken further: The Good Years as a dynamic identity, built on the crowd&#x27;s own words in pink on maroon.">
+<meta property="og:title" content="The Good Years · What did we just dance to??"><meta property="og:description" content="One route taken further: The Good Years as a dynamic identity, built on the crowd&#x27;s own words in pink on maroon.">
+<meta property="og:image" content="https://n333k0.github.io/the-good-years/og-id.jpg?v=1"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://n333k0.github.io/the-good-years/og-id.jpg?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Jost:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>:root{--mar:#48010F;--pk:#FF0A84;--fl:#F4F1EC;--blk:#0B0B0B;--bl:#FFC3DC;--dk:#1E0007;
+ --an:"Anton",Impact,"Arial Narrow",sans-serif;--fu:Futura,"Futura PT","Jost",system-ui,sans-serif;--mo:"DM Mono",ui-monospace,monospace;
+ --g:clamp(16px,4vw,72px);--ease:cubic-bezier(.76,0,.18,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mar);color:var(--pk);font:500 clamp(15px,1.1vw,18px)/1.45 var(--fu);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:var(--mo);font-weight:500;font-size:clamp(.64rem,.74vw,.8rem);letter-spacing:.06em;text-transform:uppercase;line-height:1.5}
+.fu{font-family:var(--fu)}.an{font-family:var(--an);font-weight:400;text-transform:uppercase}.b{font-weight:700}
+.mar,.pk,.fl,.blk,.bl,.pk2{background:var(--bg);color:var(--fg)}
+.mar{--bg:var(--mar);--fg:var(--pk)}.pk{--bg:var(--pk);--fg:var(--mar)}.fl{--bg:var(--fl);--fg:var(--mar)}
+.blk{--bg:var(--blk);--fg:var(--pk)}.bl{--bg:var(--bl);--fg:var(--mar)}.pk2{--bg:var(--bl);--fg:var(--mar)}
+.sec{position:relative;padding:clamp(70px,9vw,150px) 0}
+.wrap{max-width:1500px;margin:0 auto;padding:0 var(--g)}
+.dark{background:var(--dk);color:var(--fl)}.dark h2{color:var(--pk)}
+.flash{background:var(--fl);color:var(--mar)}
+.pkbg{background:var(--pk);color:var(--mar)}
+h2{font:700 clamp(2rem,4.4vw,4.6rem)/1 var(--fu);letter-spacing:-.035em;margin:0 0 .45em;max-width:17ch;text-wrap:balance}
+.lead{font-size:clamp(1.05rem,1.45vw,1.45rem);line-height:1.38;max-width:46ch;margin:0 0 1.6em;text-wrap:pretty}
+.lab{display:flex;gap:1em;align-items:center;max-width:1500px;margin:0 auto clamp(28px,3.4vw,56px);padding:0 var(--g);opacity:.8}
+.lab span{display:inline-grid;place-items:center;min-width:2.6em;height:2.6em;border-radius:99px;border:1px solid currentColor}
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,100px);align-items:center}
+/* nav */
+.topnav{position:fixed;z-index:50;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;pointer-events:none}
+.topnav > *{pointer-events:auto;background:var(--mar);color:var(--pk);box-shadow:0 0 0 1px var(--pk);padding:.7em 1.1em;border-radius:99px;text-decoration:none}
+.topnav span{background:var(--mar);color:var(--pk);box-shadow:0 0 0 1px var(--pk)}
+/* slot: a word rolling vertically inside a mask */
+.slot{display:inline-grid;vertical-align:top;clip-path:inset(-.14em -3em -.1em -3em);transition:width .7s var(--ease)}
+.slot > b{grid-area:1/1;justify-self:start;font-weight:inherit;white-space:nowrap;transform:translateY(130%);transition:transform .8s var(--ease)}
+.slot > b.on{transform:none}.slot > b.out{transform:translateY(-130%)}
+
+/* pill window */
+.pill{position:relative;display:block;overflow:hidden;border-radius:999px;aspect-ratio:4.6/1;background:#2a0009}
+.pill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.pill img.on{opacity:1}
+.pill.mouth{aspect-ratio:3.2/1}
+.pill.txt{display:inline-flex;align-items:center;justify-content:center;aspect-ratio:auto;padding:.7em 1.3em;background:var(--pk);color:var(--mar);font:500 clamp(.7rem,.9vw,.95rem)/1 var(--mo);letter-spacing:.08em;white-space:nowrap}
+.pill.btn{background:var(--fl);color:var(--mar)}
+/* masthead (TB1): THE turned, then the word, then YEARS */
+.mast{display:inline-flex;align-items:stretch;font-family:var(--an);font-weight:400;line-height:.74;text-transform:uppercase;white-space:nowrap;letter-spacing:.005em}
+.mast .the{writing-mode:vertical-rl;transform:rotate(180deg);font-size:.255em;line-height:.95;letter-spacing:.16em;text-align:center;display:flex;justify-content:center;margin-right:.03em;padding:.02em 0}
+.mast .mg{display:inline-flex;gap:.2em;padding-top:.04em}
+.mast .slot{height:.8em}
+/* stack (TB2) */
+.stk{display:inline-flex;flex-direction:column;align-items:center;font-family:var(--an);text-transform:uppercase;line-height:.84}
+.stk .s1,.stk .s4{font-family:var(--fu);font-weight:700;font-size:.11em;letter-spacing:.5em;margin:.4em 0 .6em;padding-left:.5em}
+.stk .s4{margin:.9em 0 0}
+.stk .s2,.stk .s3{line-height:.92}.stk .s2{font-size:1em}.stk .s3{font-size:.86em}
+.blk2{display:inline-block;font-family:var(--an);line-height:.86;padding:.1em .16em .02em;background:var(--fg,var(--pk));color:var(--bg,var(--mar));box-shadow:0 0 0 .05em var(--bg,var(--mar)),0 0 0 .08em var(--fg,var(--pk))}
+.sig{font:700 1em/1 var(--fu);letter-spacing:-.035em}
+.qm{display:inline-block;font:400 1em/.9 var(--an);padding:.06em .32em 0;border-radius:999px;background:var(--fg);color:var(--bg)}
+.pap{display:inline-flex;flex-direction:column;align-items:center;font:700 1em/.9 var(--fu);letter-spacing:-.04em}
+.pap b{font:400 .5em/1 var(--an);letter-spacing:.3em;padding-left:.3em;margin-bottom:.12em}
+/* quote poster block */
+.q{display:flex;flex-direction:column;align-items:stretch;width:100%;text-align:center}
+.q .ql{display:block;font:400 10px/.9 var(--an);text-transform:uppercase;white-space:nowrap;letter-spacing:-.005em}
+.q .pill{margin:3.5% 0 3%;width:100%}
+/* tiles */
+.tile{container-type:inline-size;display:grid;place-items:center;aspect-ratio:16/10;border-radius:14px;overflow:hidden;padding:6%}
+.tile .mast{font-size:15cqw}.tile .stk{font-size:20cqw}.tile .blk2{font-size:22cqw}.tile .sig{font-size:10cqw}.tile .qm{font-size:30cqw}.tile .pap{font-size:11cqw}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,1,.3,1);transition-delay:calc(var(--k,0) * 70ms)}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}
+.js .rv.in{opacity:1;transform:none}
+
+/* cover */
+.cov{min-height:100svh;display:flex;flex-direction:column;padding:clamp(70px,7vw,96px) var(--g) clamp(22px,2.6vw,40px)}
+.ctop{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;gap:clamp(12px,3vw,50px);align-items:start}
+.ctop .fut,.ctop > p:first-child{font:700 clamp(1rem,1.5vw,1.6rem)/1 var(--fu);letter-spacing:-.03em;margin:0}
+.ctop .mono{margin:0}.ctop i{display:block;font-style:normal;opacity:.6;margin-bottom:.4em}
+.cmark{margin:auto;font:400 min(26vw,23svh)/.84 var(--an);text-transform:uppercase;display:flex;flex-direction:column;align-items:center;padding:4vh 0}
+.cmark .l1{display:flex;align-items:stretch;line-height:.76}
+.cmark .the{writing-mode:vertical-rl;transform:rotate(180deg);font-size:.255em;line-height:.95;letter-spacing:.16em;text-align:center;margin-right:.03em}
+.cmark .slot{height:.8em;padding-top:.04em}
+.cmark .cp{width:2.7em;margin:.1em 0 .12em}
+.cmark .l2{display:block;line-height:.8;padding-top:.02em}
+.cbot{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:end}
+.cbot p{margin:0}.cbot .r{text-align:right}
+.wip{display:inline-flex;align-items:center;gap:.6em;background:var(--pk);color:var(--mar);border-radius:99px;padding:.6em 1em;font:500 clamp(.62rem,.7vw,.76rem)/1 var(--mo);letter-spacing:.06em;text-transform:uppercase;justify-self:start}
+.wip i{width:.55em;height:.55em;border-radius:50%;background:var(--mar);animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.15}}
+/* rail */
+.rail,.mrail{overflow:hidden;background:var(--pk);color:var(--mar);padding:clamp(10px,1.2vw,18px) 0;white-space:nowrap}
+.rail > div,.mrail > div{display:inline-flex;align-items:center;gap:.6em;animation:run 60s linear infinite;font:400 clamp(1.5rem,3vw,3.2rem)/1 var(--an);text-transform:uppercase}
+.rail i,.mrail i{display:inline-block;width:.6em;height:.6em}
+.rail .st,.mrail .st,.st{width:100%;height:100%;display:block}
+@keyframes run{to{transform:translateX(-50%)}}
+/* idea */
+.pillars{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.pillars li{display:grid;grid-template-columns:9em 1fr;gap:1em;padding:1em 0;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}
+.pillars p{margin:0;color:var(--fl)}
+.origin{margin:0}.origin img{border-radius:12px;width:100%;box-shadow:0 30px 80px -30px #000}
+.origin figcaption{margin-top:1em;opacity:.75;max-width:40ch}
+/* from */
+.ogrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,1.4vw,22px)}
+.ogrid figure{margin:0;grid-column:span 2}
+.ogrid figure > div:first-child{position:relative;background:#fff;border-radius:12px;aspect-ratio:4/3;overflow:hidden}
+.ogrid figure > div:first-child img{position:absolute;inset:9%;width:82%;height:82%;object-fit:contain}
+.ogrid figcaption{margin-top:.8em;opacity:.7}
+.ogrid.two2 figure{grid-column:span 3}.ogrid.two2 .tile{aspect-ratio:16/9;background:var(--bg)}
+.becomes{display:flex;align-items:center;gap:1em;margin:clamp(30px,4vw,60px) 0}
+.becomes i{flex:1;height:1px;background:currentColor;opacity:.35}
+/* logo construction */
+.cons{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(30px,4vw,80px);align-items:center}
+.cmk{position:relative;font-size:min(8.6vw,150px);padding:.5em .3em;border:1px dashed color-mix(in srgb,var(--pk) 40%,transparent);display:flex;justify-content:center;border-radius:6px}
+.cmk .g{position:absolute;left:0;right:0;height:0;border-top:1px dashed color-mix(in srgb,var(--fl) 45%,transparent)}
+.cmk .g1{top:.5em}.cmk .g2{top:1.25em}.cmk .g3,.cmk .g4{top:0;bottom:0;left:auto;right:auto;width:0;height:auto;border-top:0;border-left:1px dashed color-mix(in srgb,var(--fl) 45%,transparent)}
+.cmk .g3{left:.3em}.cmk .g4{right:.3em}
+.notes{list-style:none;margin:0;padding:0;color:var(--fl);text-transform:none;letter-spacing:.01em;font-size:clamp(.74rem,.85vw,.9rem)}
+.notes li{display:grid;grid-template-columns:2.4em 1fr;padding:.9em 0;border-top:1px solid color-mix(in srgb,var(--pk) 30%,transparent)}
+.notes b{color:var(--pk);font-weight:500}
+/* family */
+.fgrid,.vgrid,.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,26px);margin-top:clamp(30px,4vw,60px)}
+.fgrid figure,.vgrid figure,.mgrid figure,.wgrid figure{margin:0}
+.fgrid figcaption,.mgrid figcaption{display:grid;gap:.3em;margin-top:.9em}
+.fgrid figcaption span,.mgrid figcaption span{opacity:.8;font-size:.95em}
+.fgrid .tile{aspect-ratio:4/3}
+.vgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.vgrid .tile{aspect-ratio:4/3}.vgrid .tile .mast{font-size:14cqw}
+.vgrid figcaption{margin-top:.7em}
+/* dynamic demo */
+.demo{background:var(--mar);color:var(--pk);border-radius:16px;padding:clamp(30px,5vw,80px) var(--g) clamp(22px,3vw,40px);display:grid;justify-items:center;gap:clamp(20px,3vw,40px)}
+.demo .dmk{font-size:min(13vw,200px)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chips button{font:500 .78rem/1 var(--mo);letter-spacing:.08em;padding:.8em 1.2em;border-radius:99px;border:1px solid var(--pk);background:transparent;color:var(--pk);cursor:pointer;transition:background .2s,color .2s}
+.chips button.on,.chips button:hover{background:var(--pk);color:var(--mar)}
+.rules{list-style:none;padding:0;margin:clamp(30px,4vw,60px) 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.rules li{border:1px solid currentColor;border-radius:99px;padding:.7em 1.1em}
+/* window */
+.wkinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 12px;align-items:end}
+.wkinds > div{display:grid;gap:.6em}
+.wkinds .pill{width:100%}
+.wkinds .pill.txt{width:100%;aspect-ratio:4.6/1;padding:0;font-size:clamp(.56rem,.7vw,.78rem)}
+.wkinds .pill.mouth{aspect-ratio:4.6/1}
+.wdemo{background:var(--pk);border-radius:16px;padding:clamp(24px,4vw,60px);color:var(--mar)}
+/* voice */
+.qlist{list-style:none;margin:clamp(20px,3vw,40px) 0 0;padding:0}
+.qlist li{display:flex;justify-content:space-between;align-items:baseline;gap:1em;border-top:1px solid color-mix(in srgb,var(--mar) 35%,transparent);padding:.18em 0 .1em}
+.qlist li span{text-wrap:balance;font:400 clamp(2rem,6.6vw,7.6rem)/.95 var(--an);text-transform:uppercase;transition:transform .5s cubic-bezier(.2,1,.3,1),color .3s}
+.qlist li i{font-style:normal;white-space:nowrap;opacity:.7}
+.qlist li:hover span{transform:translateX(1.4vw) skewX(-5deg);color:var(--fl)}
+/* things */
+.things{padding:0}
+.things .tw{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.4em;height:min(86svh,62vw);overflow:hidden;padding:0 var(--g);font:400 clamp(2.4rem,7vw,8.6rem)/.9 var(--an);text-transform:uppercase}
+.things .tl{align-self:center;margin:0;color:var(--fl)}
+.things .tr{overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.roll{list-style:none;margin:0;padding:0;animation:roll 30s linear infinite}.roll li{white-space:nowrap}
+@keyframes roll{to{transform:translateY(-50%)}}
+.things .cap,.world .cap{position:absolute;left:var(--g);bottom:16px;opacity:.75;margin:0}
+/* movement */
+.mgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mv{container-type:inline-size;aspect-ratio:4/5;border-radius:14px;overflow:hidden;display:grid;place-items:center;position:relative;padding:8%}
+.mv .mast{font-size:17cqw}
+.mv .q.sm2{width:100%}
+.mv .pill.open{animation:open 4.2s var(--ease) infinite}
+@keyframes open{0%,8%{clip-path:inset(48% 49.5% round 999px)}35%,80%{clip-path:inset(0 0 round 999px)}100%{clip-path:inset(48% 49.5% round 999px)}}
+.land{font:400 21cqw/.86 var(--an);text-align:center;margin:0}
+.qq{display:inline-flex}.qq b{display:inline-block;font-weight:400;animation:land 3s cubic-bezier(.3,1.5,.5,1) infinite}
+.qq b + b{animation-delay:.14s}
+@keyframes land{0%,10%{transform:translateY(-180%);opacity:0}28%,85%{transform:none;opacity:1}100%{transform:none;opacity:0}}
+.flashy{padding:0}.flashy img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.flashy .fl{position:absolute;inset:0;background:#fff;opacity:0;animation:flash 3.6s ease-out infinite}
+.flashy .pill{position:absolute;bottom:8%;left:50%;transform:translateX(-50%)}
+@keyframes flash{0%,62%{opacity:0}64%{opacity:.95}100%{opacity:0}}
+.morph > div{position:absolute;inset:0;display:grid;place-items:center;animation:morph 7.5s var(--ease) infinite;opacity:0}
+.morph .m2{animation-delay:2.5s}.morph .m3{animation-delay:5s}
+.morph .stk{font-size:30cqw}.morph .blk2{font-size:34cqw;--fg:var(--mar);--bg:var(--pk)}.morph .mast{font-size:15cqw}
+@keyframes morph{0%{opacity:0;transform:scale(.9)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:scale(1.06)}}
+.mv .roll.sm{font:400 13cqw/.92 var(--an);text-transform:uppercase;animation-duration:16s;align-self:start;text-align:center}
+.mv:has(.roll.sm){place-items:start center;-webkit-mask:linear-gradient(transparent,#000 18%,#000 82%,transparent);mask:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.mv .mrail{width:100%;background:transparent;padding:0}
+.mv .mrail > div{font-size:17cqw;animation-duration:18s}
+.cd{display:flex;flex-direction:column;align-items:center;font:400 46cqw/.82 var(--an);margin:0}
+.cd > span:last-child{font-size:.36em;line-height:1}
+.cd .slot{height:.82em}.cd .slot > b{justify-self:center}
+/* type */
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,40px);margin-top:clamp(30px,4vw,60px)}
+.ty{border-top:2px solid currentColor;padding-top:1em}
+.ty .aa{font-size:clamp(6rem,14vw,15rem);line-height:.9;margin:.1em 0}
+.ty .aa.an{text-transform:none}.ty .aa.fu{font-weight:700;letter-spacing:-.04em}.ty .aa.mo{font-family:var(--mo);font-weight:400;letter-spacing:-.05em}
+.ty .ab{font-size:clamp(1.2rem,1.9vw,2rem);line-height:1.05;margin:0 0 .8em;min-height:2.2em}
+.ty .ab.mo{font-family:var(--mo);font-size:clamp(.9rem,1.2vw,1.2rem);letter-spacing:.04em}
+.ty .ab.fu{font-weight:500;letter-spacing:-.02em}
+.ty .use{opacity:.8;max-width:32ch}
+.spec{margin-top:clamp(40px,6vw,100px);background:var(--mar);color:var(--pk);border-radius:16px;padding:clamp(26px,4vw,64px)}
+.spec .an{font-size:clamp(2.4rem,7.2vw,8.2rem);line-height:.86;margin:0 0 .3em;text-wrap:balance}
+.spec .fu{font-size:clamp(1.1rem,2vw,2rem);font-weight:500;color:var(--fl);max-width:34ch;margin:0 0 1.2em;line-height:1.2}
+/* colour */
+.pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1vw,16px);margin-top:clamp(30px,4vw,60px)}
+.sw{aspect-ratio:3/4.4;border-radius:14px;padding:1em;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.sw b{font:700 clamp(1.1rem,1.6vw,1.6rem)/1 var(--fu);letter-spacing:-.03em}
+.dose-l{margin:clamp(40px,5vw,80px) 0 1em}
+.dose{display:flex;height:clamp(70px,8vw,120px);border-radius:14px;overflow:hidden}
+.dose i{display:flex;align-items:flex-end;padding:.8em;font:500 .7rem/1 var(--mo);letter-spacing:.06em;text-transform:uppercase;font-style:normal}
+.combos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,16px);margin-top:clamp(12px,1.4vw,20px)}
+.combos .tile{aspect-ratio:4/3;position:relative}.combos .tile .mono{position:absolute;left:1em;bottom:.8em}
+/* posters */
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,30px);margin-top:clamp(30px,4vw,60px)}
+.post{container-type:inline-size;aspect-ratio:2/3;border-radius:6px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:5% 5.5%;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.post .pt,.post .pb{display:flex;justify-content:space-between;margin:0;font-size:3.2cqw}
+.post .q{margin:auto 0}
+.post.photo{padding:0}
+.post.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.post .pov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:7% 6%;background:linear-gradient(rgba(72,1,15,.55),transparent 30%,transparent 62%,rgba(72,1,15,.75))}
+.post .pm{font-size:12.5cqw;color:var(--pk)}
+.post .pill.qp{background:var(--pk);color:var(--mar);font:400 8.4cqw/1 var(--an);padding:.28em .6em .18em;letter-spacing:.01em}
+.posters .pgrid .post.fl .pill,.posters .pgrid .post.pk .pill{background:var(--mar)}
+/* world */
+.world{padding:0;background:var(--blk)}.world .hero{width:100%;height:auto;max-height:100svh;object-fit:cover}
+.world .cap{color:var(--fl)}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,22px);margin-top:clamp(30px,4vw,60px);align-items:start}
+.wgrid img{width:100%;border-radius:10px}
+.wgrid.p4{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* instagram */
+.phone{max-width:960px;margin:clamp(30px,4vw,60px) auto 0;background:#fff;color:#111;border-radius:22px;padding:clamp(16px,2.4vw,34px);box-shadow:0 40px 90px -40px rgba(72,1,15,.55)}
+.ighead{display:flex;align-items:center;gap:1.2em}
+.ighead p{margin:0}.ighead .fu{font-size:1.2rem}
+.av{container-type:inline-size;width:clamp(62px,7vw,96px);aspect-ratio:1;border-radius:50%;background:var(--mar);display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--pk);--bg:var(--mar);--fg:var(--pk)}
+.av .blk2{font-size:30cqw}
+.igbio{font-size:.95rem;line-height:1.35;margin:1em 0}
+.hl{display:flex;gap:clamp(10px,2vw,26px);margin:0 0 1.2em;overflow-x:auto}
+.hl span{display:grid;justify-items:center;gap:.4em}
+.hl i{display:grid;place-items:center;width:clamp(50px,5.4vw,70px);aspect-ratio:1;border-radius:50%;font:400 clamp(1rem,1.4vw,1.4rem)/1 var(--an);font-style:normal;box-shadow:0 0 0 2px #fff,0 0 0 3px #ddd}
+.hl b{font-weight:500;color:#111;font-size:.6rem}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.ig{container-type:inline-size;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;position:relative;padding:8%}
+.ig .mast{font-size:17cqw}.ig .stk{font-size:30cqw}.ig .blk2{font-size:36cqw}
+.ig.photo{padding:0}.ig.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ig.photo .pill{position:absolute;bottom:7%;left:50%;transform:translateX(-50%);font-size:5cqw;padding:.6em 1em}
+.ig.lu{place-items:start;align-content:space-between}.ig.lu .an{font-size:21cqw;line-height:.86;margin:0}
+.ig.lu ul{list-style:none;padding:0;margin:0;font:700 7.4cqw/1.12 var(--fu);letter-spacing:-.02em;color:var(--fl)}
+.ig.lu .mono,.ig.dt .mono{font-size:4.4cqw;margin:0}
+.ig.dt{align-content:space-between;justify-items:center}.ig.dt .an{font-size:40cqw;line-height:.86;margin:0}.ig.dt .pill{width:100%}
+.ig.fl .pill,.ig.pk .pill{background:var(--mar)}
+.stl{margin:clamp(40px,5vw,80px) 0 1em}
+.stories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.2vw,18px)}
+.story{box-shadow:0 0 0 1px rgba(72,1,15,.14),0 24px 50px -28px rgba(72,1,15,.5);container-type:inline-size;aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6cqw;padding:10% 8%;text-align:center}
+.story .bar{position:absolute;top:4%;left:6%;right:6%;height:2px;background:color-mix(in srgb,currentColor 35%,transparent)}
+.story .bar::after{content:"";position:absolute;inset:0;background:currentColor;transform-origin:left;animation:sbar 5s linear infinite}
+@keyframes sbar{from{transform:scaleX(0)}}
+.story .mono{font-size:6cqw;margin:0}
+.story .cd{font-size:62cqw}
+.story .mast{font-size:17cqw}.story .fu{font-weight:500;font-size:8cqw;line-height:1.15;margin:0}
+.story .blk2{font-size:44cqw}.story .pill.txt{font-size:6cqw}
+.story .pollq{font-size:15cqw;line-height:.86;margin:0}
+.poll{display:grid;gap:3cqw;width:100%}.poll span{background:var(--fl);color:var(--mar);border-radius:99px;padding:.7em;font:700 7cqw/1 var(--fu)}
+.story .q.sq{width:100%}
+/* closing */
+.close{padding:clamp(90px,10vw,170px) var(--g) clamp(40px,4vw,60px)}
+.q.end{max-width:1200px;margin:0 auto}
+.cl{padding:clamp(40px,5vw,80px) 0 0;text-align:center}
+.cl .lead{margin:0 auto 1.4em;color:var(--fl)}
+.links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 3em}
+.btnl{display:inline-block;padding:1em 1.5em;border-radius:99px;background:var(--pk);color:var(--mar);text-decoration:none;font:500 .8rem/1 var(--mo);letter-spacing:.06em;text-transform:uppercase}
+.btnl.o{background:transparent;color:var(--pk);box-shadow:inset 0 0 0 1px var(--pk)}
+.foot{opacity:.6}
+/* review mode */
+.shot .pill.open,.shot .qq b,.shot .morph > div,.shot .flashy .fl{animation:none}.shot .morph .m2,.shot .morph .m3{display:none}.shot .morph .m1{opacity:1}
+.shot .rv{opacity:1!important;transform:none!important}
+/* mobile */
+@media (max-width:900px){
+ .two,.cons{grid-template-columns:minmax(0,1fr)}
+ .ctop{grid-template-columns:1fr 1fr}.ctop > p:first-child{grid-column:1/-1}
+ .cbot{grid-template-columns:1fr;justify-items:start;gap:8px}.cbot .r{text-align:left}
+ .cmark{font-size:min(30vw,17svh)}
+ .ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}.ogrid figure,.ogrid.two2 figure{grid-column:span 1}.ogrid.two2{grid-template-columns:minmax(0,1fr)}
+ .fgrid,.mgrid,.vgrid,.pgrid,.wgrid,.combos,.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tgrid{grid-template-columns:minmax(0,1fr)}
+ .pal{grid-template-columns:repeat(3,minmax(0,1fr))}.sw{aspect-ratio:1}
+ .wkinds{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .stories{grid-template-columns:repeat(5,minmax(46%,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.story{scroll-snap-align:start}
+ .things .tw{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);font-size:13vw;height:min(90svh,160vw);padding-top:40px}
+ .qlist li{flex-direction:column;gap:.2em;padding:.5em 0}
+ .pillars li{grid-template-columns:1fr;gap:.3em}
+ .topnav span{display:none}
+ .wgrid.p4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wgrid:not(.p4) figure:first-child{grid-column:1/-1}
+ .phone{padding:12px;border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style></head><body>
+<nav class="topnav"><a href="presentacion-de-marca.html" class="mono">← All routes</a></nav>
+<header class="cov sec mar" id="top">
+ <div class="ctop">
+  <p class="fut b">The Good Years</p>
+  <p class="mono"><i>Route in depth</i>What did we just dance to??</p>
+  <p class="mono"><i>Client</i>RASA · Nostalgia festival</p>
+  <p class="mono"><i>Year</i>2026</p>
+ </div>
+ <h1 class="cmark" aria-label="The Good Years">
+  <span class="l1"><span class="the">THE</span><span class="slot big" data-roll><b class=on>GOOD</b><b>RAVE</b><b>PROM</b><b>POP</b><b>DISCO</b><b>FLASH</b><b>GLOSS</b><b>ALT</b></span></span>
+  <span class="pill cp" data-cycle><img src="assets/id/e1.jpg" alt="" class=on><img src="assets/id/e2.jpg" alt=""><img src="assets/id/e3.jpg" alt=""><img src="assets/id/e5.jpg" alt=""></span>
+  <span class="l2">YEARS</span>
+ </h1>
+ <div class="cbot"><p class="wip"><i></i>Preview · drafts, to be designed</p><p class="mono">One route, taken further · a dynamic identity</p><p class="mono r">80s · 90s · 2000s</p></div>
+</header><div class="rail" aria-hidden="true"><div><span>WHAT DID WE JUST DANCE TO??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHO&#x27;S DRIVING??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WAS THAT 1999??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>CAN WE GO BACK??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>IS THIS THE REMIX??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHERE&#x27;S MY OTHER SHOE??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>DID THEY JUST PLAY THAT??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHO TOOK MY LIP GLOSS??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>ONE MORE SONG??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHAT YEAR IS IT??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHAT DID WE JUST DANCE TO??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHO&#x27;S DRIVING??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WAS THAT 1999??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>CAN WE GO BACK??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>IS THIS THE REMIX??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHERE&#x27;S MY OTHER SHOE??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>DID THEY JUST PLAY THAT??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHO TOOK MY LIP GLOSS??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>ONE MORE SONG??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHAT YEAR IS IT??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i></div></div><section class="sec mar idea" id="idea"><p class="lab mono"><span>01</span>The idea</p>
+ <div class="wrap two">
+  <div>
+   <h2 class="rv">A brand that talks like the night.</h2>
+   <p class="lead rv d1">Every great night ends with the same question, shouted over the music. This route turns that voice into the identity: the crowd writes the headlines, their eyes are the window, and the name changes with the night.</p>
+   <ol class="pillars rv d2">
+    <li><b class="mono">The voice</b><p>Crowd quotes as headlines, always ending in two question marks.</p></li>
+    <li><b class="mono">The window</b><p>A pill cut through the type that shows who said it.</p></li>
+    <li><b class="mono">The slot</b><p>The ___ Years. Good is the master word; every stage brings its own.</p></li>
+   </ol>
+  </div>
+  <figure class="rv d1 origin"><img class="" src="assets/r8j/g12.jpg" alt="" loading="lazy"><figcaption class="mono">Where it started: one poster from the creative concepts, now a whole system.</figcaption></figure>
+ </div></section><section class="sec flash from" id="from"><p class="lab mono"><span>02</span>Where it comes from</p>
+ <div class="wrap">
+  <h2 class="rv">Nothing starts from zero. It brings the marks still in play together.</h2>
+  <p class="lead rv d1">The Anton masthead, stack and block chosen in the earlier round. The Futura lettering of the routes. The Paparazzi Issue logos. On their own they were options; here they become one family with one voice.</p>
+  <div class="ogrid rv d2"><figure class="w"><div><img src="exports/the-good-years-TB1-black.png" alt="" loading="lazy"></div><figcaption class="mono">Earlier round · the masthead</figcaption></figure><figure class=""><div><img src="exports/the-good-years-TB2-black.png" alt="" loading="lazy"></div><figcaption class="mono">Earlier round · the stack</figcaption></figure><figure class=""><div><img src="exports/the-good-years-TB8-black.png" alt="" loading="lazy"></div><figcaption class="mono">Earlier round · the block</figcaption></figure><figure class="w"><div><img src="assets/r8j/lb-a.jpg" alt="" loading="lazy"></div><figcaption class="mono">The Paparazzi Issue · logo ideas</figcaption></figure><figure class="w"><div><img src="assets/marks/clean.png" alt="" loading="lazy"></div><figcaption class="mono">Clean Cut · Futura Medium</figcaption></figure><figure class=""><div><img src="assets/r8j/L1.jpg" alt="" loading="lazy"></div><figcaption class="mono">The Paparazzi Issue · TGY</figcaption></figure></div>
+  <div class="becomes rv"><span class="mono">Becomes</span><i></i></div>
+  <div class="ogrid two2 rv">
+   <figure class="w"><div class="tile mar"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span></div><figcaption class="mono">The masthead, in pink on maroon</figcaption></figure>
+   <figure><div class="tile pk"><span class="stk "><span class="s1">THE</span><span class="s2">GOOD</span><span class="s3">YEARS</span><span class="s4">ISSUE 01</span></span></div><figcaption class="mono">The stack, for covers and posters</figcaption></figure>
+  </div>
+ </div></section><section class="sec mar logo" id="logo"><p class="lab mono"><span>03</span>The logo</p>
+ <div class="wrap">
+  <h2 class="rv">The masthead stays. Everything else moves.</h2>
+  <div class="cons rv d1">
+   <div class="cmk"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><i class="g g1"></i><i class="g g2"></i><i class="g g3"></i><i class="g g4"></i></div>
+   <ul class="notes mono">
+    <li><b>01</b>Anton, capitals, set tight. The same face as the posters, so the logo and the headlines speak alike.</li>
+    <li><b>02</b>THE turns ninety degrees and sits at the height of the capitals, like a magazine masthead.</li>
+    <li><b>03</b>One colour at a time. Pink on maroon is the master; it also works maroon on pink, pink on black and black on flash.</li>
+    <li><b>04</b>Clear space: the width of THE on every side.</li>
+   </ul>
+  </div>
+ </div></section><section class="sec dark fam" id="family"><p class="lab mono"><span>04</span>The logo family</p>
+ <div class="wrap">
+  <h2 class="rv">Six marks, one family. Each one has a job.</h2>
+  <div class="fgrid"><figure class="rv" style="--k:0"><div class="tile mar"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span></div><figcaption><b class="mono">Masthead</b><span>Headers, the website, the top of every poster.</span></figcaption></figure><figure class="rv" style="--k:1"><div class="tile pk"><span class="stk "><span class="s1">THE</span><span class="s2">GOOD</span><span class="s3">YEARS</span><span class="s4">ISSUE 01</span></span></div><figcaption><b class="mono">Stack</b><span>Covers, square posts, the stage screens.</span></figcaption></figure><figure class="rv" style="--k:2"><div class="tile blk"><span class="blk2">TGY</span></div><figcaption><b class="mono">Block</b><span>Small sizes: the avatar, wristbands, caps, stamps.</span></figcaption></figure><figure class="rv" style="--k:3"><div class="tile fl"><span class="sig">The Good Years</span></div><figcaption><b class="mono">Signature</b><span>Futura Bold for running text, credits and partners.</span></figcaption></figure><figure class="rv" style="--k:4"><div class="tile mar"><span class="qm">??</span></div><figcaption><b class="mono">The double question</b><span>A sign-off: stickers, the end of every caption.</span></figcaption></figure><figure class="rv" style="--k:5"><div class="tile pk2"><span class="pap"><b>THE</b>Good Years</span></div><figcaption><b class="mono">Paparazzi lockup</b><span>Anton and Futura together, for editorial pages.</span></figcaption></figure></div>
+ </div></section><section class="sec pkbg dyn" id="dynamic"><p class="lab mono"><span>05</span>The dynamic mark</p>
+ <div class="wrap">
+  <h2 class="rv">The name changes with the night.</h2>
+  <p class="lead rv d1">The ___ Years is a frame. Good is the master word. Each stage, campaign or moment swaps in its own word, and the mark rolls to it with the same vertical move as the cover. The frame never changes: THE and YEARS stay put.</p>
+  <div class="demo rv d2"><div class="dmk"><span class="mast live"><span class="the">THE</span><span class="mg"><span class="slot mw" data-roll><b class=on>GOOD</b><b>RAVE</b><b>PROM</b><b>POP</b><b>DISCO</b><b>FLASH</b><b>GLOSS</b><b>ALT</b></span> YEARS</span></span></div>
+   <div class="chips" role="group" aria-label="Pick a word"><button type="button" data-w="0" class=on>GOOD</button><button type="button" data-w="1">RAVE</button><button type="button" data-w="2">PROM</button><button type="button" data-w="3">POP</button><button type="button" data-w="4">DISCO</button><button type="button" data-w="5">FLASH</button><button type="button" data-w="6">GLOSS</button><button type="button" data-w="7">ALT</button></div></div>
+  <div class="vgrid"><figure class="rv" style="--k:0"><div class="tile mar"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span></div><figcaption class="mono">The master word</figcaption></figure><figure class="rv" style="--k:1"><div class="tile bl"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">RAVE</span> YEARS</span></span></div><figcaption class="mono">Stage · The Rave</figcaption></figure><figure class="rv" style="--k:2"><div class="tile fl"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">PROM</span> YEARS</span></span></div><figcaption class="mono">Stage · Prom Night</figcaption></figure><figure class="rv" style="--k:3"><div class="tile blk"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">POP</span> YEARS</span></span></div><figcaption class="mono">Stage · Pop Royalty</figcaption></figure><figure class="rv" style="--k:4"><div class="tile bl"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">ALT</span> YEARS</span></span></div><figcaption class="mono">Stage · Alt Nation</figcaption></figure><figure class="rv" style="--k:5"><div class="tile mar"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">DISCO</span> YEARS</span></span></div><figcaption class="mono">Stage · Studio 54</figcaption></figure><figure class="rv" style="--k:6"><div class="tile blk"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">FLASH</span> YEARS</span></span></div><figcaption class="mono">The photo wall</figcaption></figure><figure class="rv" style="--k:7"><div class="tile fl"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GLOSS</span> YEARS</span></span></div><figcaption class="mono">A beauty partner</figcaption></figure></div>
+  <ul class="rules mono rv"><li>One word, five letters or fewer</li><li>Always capitals</li><li>Good leads every campaign</li><li>The word rolls; it never fades or slides</li></ul>
+ </div></section><section class="sec mar win" id="window"><p class="lab mono"><span>06</span>The window</p>
+ <div class="wrap two">
+  <div>
+   <h2 class="rv">A window into the crowd.</h2>
+   <p class="lead rv d1">A pill-shaped window cut through the type. It shows who said it: a pair of eyes, sunglasses, a mouth mid-chorus. It can also hold a video, the date or the button to buy tickets.</p>
+   <div class="wkinds rv d2"><div><span class="mono">Eyes</span><span class="pill "><img src="assets/id/e2.jpg" alt="" class=on></span></div><div><span class="mono">Shades</span><span class="pill "><img src="assets/id/e3.jpg" alt="" class=on></span></div><div><span class="mono">Mouth</span><span class="pill mouth"><img src="assets/id/m1.jpg" alt="" class=on></span></div><div><span class="mono">Date</span><span class="pill txt">SAT 14 NOV</span></div><div><span class="mono">Button</span><span class="pill txt btn">GET TICKETS →</span></div></div>
+  </div>
+  <div class="rv d1 wdemo"><div class="q big"><span class="ql">WHO&#x27;S</span><span class="pill cyc" data-cycle><img src="assets/id/e1.jpg" alt="" class=on></span><span class="ql">DRIVING??</span></div></div>
+ </div></section><section class="sec pkbg voice" id="voice"><p class="lab mono"><span>07</span>The voice</p>
+ <div class="wrap">
+  <h2 class="rv">Headlines written by the crowd.</h2>
+  <p class="lead rv d1">Always a question, always two question marks, never more than six words. Things people really say on a night out, collected at every edition and printed big.</p>
+  <ul class="qlist"><li class="rv"><span>WHAT DID WE JUST DANCE TO??</span><i class="mono">Sing Along Club · 01:12</i></li><li class="rv"><span>WHO&#x27;S DRIVING??</span><i class="mono">Taxi rank · 03:40</i></li><li class="rv"><span>WAS THAT 1999??</span><i class="mono">Pop Royalty · 23:58</i></li><li class="rv"><span>CAN WE GO BACK??</span><i class="mono">The Rave · 02:15</i></li><li class="rv"><span>IS THIS THE REMIX??</span><i class="mono">Alt Nation · 00:31</i></li><li class="rv"><span>WHERE&#x27;S MY OTHER SHOE??</span><i class="mono">Roller rink · 01:47</i></li><li class="rv"><span>DID THEY JUST PLAY THAT??</span><i class="mono">Main stage · 22:04</i></li><li class="rv"><span>WHO TOOK MY LIP GLOSS??</span><i class="mono">Bathroom mirror · 00:09</i></li><li class="rv"><span>ONE MORE SONG??</span><i class="mono">Last song · 03:59</i></li><li class="rv"><span>WHAT YEAR IS IT??</span><i class="mono">The morning after · 11:20</i></li></ul>
+ </div></section><section class="sec mar things" id="things"><div class="tw"><p class="tl">THINGS<br>WE DO</p><div class="tr"><ul class="roll"><li>SING ALONG</li><li>POP ROYALTY</li><li>THE RAVE</li><li>PROM NIGHT</li><li>STUDIO 54</li><li>ALT NATION</li><li>SPRING BREAK</li><li>MIXTAPES</li><li>ROLLER RINK</li><li>GLAMOUR SHOTS</li><li>POLAROIDS</li><li>FLASH</li><li>LIP GLOSS</li><li>THE TAXI HOME</li><li>SING ALONG</li><li>POP ROYALTY</li><li>THE RAVE</li><li>PROM NIGHT</li><li>STUDIO 54</li><li>ALT NATION</li><li>SPRING BREAK</li><li>MIXTAPES</li><li>ROLLER RINK</li><li>GLAMOUR SHOTS</li><li>POLAROIDS</li><li>FLASH</li><li>LIP GLOSS</li><li>THE TAXI HOME</li></ul></div></div>
+ <p class="mono cap">Motion · the stacked list that keeps rolling, the programme as a feeling</p></section><section class="sec dark mov" id="movement"><p class="lab mono"><span>08</span>Movement</p>
+ <div class="wrap">
+  <h2 class="rv">Eight ways it moves, each one with a reason.</h2>
+  <div class="mgrid"><figure class="rv" style="--k:0"><div class="mv mar"><span class="mast sm"><span class="the">THE</span><span class="mg"><span class="slot mw" data-roll><b class=on>GOOD</b><b>RAVE</b><b>PROM</b><b>POP</b><b>DISCO</b><b>FLASH</b><b>GLOSS</b><b>ALT</b></span> YEARS</span></span></div><figcaption><b class="mono">01 · The slot roll</b><span>The name changes with the night.</span></figcaption></figure><figure class="rv" style="--k:1"><div class="mv pk"><div class="q sm2"><span class="ql">WAS THAT</span><span class="pill open"><img src="assets/id/e2.jpg" alt="" class=on></span><span class="ql">1999??</span></div></div><figcaption><b class="mono">02 · The window opens</b><span>The crowd is let in: a line becomes a window.</span></figcaption></figure><figure class="rv" style="--k:2"><div class="mv mar"><p class="land">ONE MORE<br>SONG<span class="qq"><b>?</b><b>?</b></span></p></div><figcaption><b class="mono">03 · The question lands</b><span>Two marks drop in, like a shout.</span></figcaption></figure><figure class="rv" style="--k:3"><div class="mv blk flashy"><img class="" src="assets/r8j/s6.jpg" alt="" loading="lazy"><i class="fl"></i><span class="pill txt">FLASH</span></div><figcaption><b class="mono">04 · The flash</b><span>A camera goes off, the picture stays.</span></figcaption></figure><figure class="rv" style="--k:4"><div class="mv pk morph"><div class="m1"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span></div><div class="m2"><span class="stk "><span class="s1">THE</span><span class="s2">GOOD</span><span class="s3">YEARS</span><span class="s4">ISSUE 01</span></span></div><div class="m3"><span class="blk2">TGY</span></div></div><figcaption><b class="mono">05 · The stack</b><span>Masthead, stack and block are one mark folding.</span></figcaption></figure><figure class="rv" style="--k:5"><div class="mv mar"><ul class="roll sm"><li>SING ALONG</li><li>POP ROYALTY</li><li>THE RAVE</li><li>PROM NIGHT</li><li>STUDIO 54</li><li>ALT NATION</li><li>SPRING BREAK</li><li>MIXTAPES</li><li>SING ALONG</li><li>POP ROYALTY</li><li>THE RAVE</li><li>PROM NIGHT</li><li>STUDIO 54</li><li>ALT NATION</li><li>SPRING BREAK</li><li>MIXTAPES</li></ul></div><figcaption><b class="mono">06 · The list</b><span>The programme rolls like a tracklist.</span></figcaption></figure><figure class="rv" style="--k:6"><div class="mv pk"><div class="mrail"><div><span>WHAT DID WE JUST DANCE TO??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHO&#x27;S DRIVING??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WAS THAT 1999??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>CAN WE GO BACK??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>IS THIS THE REMIX??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHAT DID WE JUST DANCE TO??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WHO&#x27;S DRIVING??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>WAS THAT 1999??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>CAN WE GO BACK??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i><span>IS THIS THE REMIX??</span><i><svg class="st" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3l13.6 30.3 33 3.6-24.6 22.3 6.9 32.5L50 75.2 21.1 91.7 28 59.2 3.4 36.9l33-3.6z" fill="currentColor"/></svg></i></div></div></div><figcaption><b class="mono">07 · The rail</b><span>Quotes running under everything.</span></figcaption></figure><figure class="rv" style="--k:7"><div class="mv blk"><p class="cd"><span class="slot cdn" data-roll><b class=on>23</b><b>22</b><b>21</b><b>20</b><b>19</b><b>18</b><b>17</b></span><span>DAYS??</span></p></div><figcaption><b class="mono">08 · The countdown</b><span>Days left, asked as a question.</span></figcaption></figure></div>
+ </div></section><section class="sec flash typo" id="type"><p class="lab mono"><span>09</span>Typography</p>
+ <div class="wrap">
+  <h2 class="rv">One face shouts, one talks, one keeps time.</h2>
+  <div class="tgrid">
+   <div class="ty rv"><p class="mono">Display · Anton</p><p class="aa an">Aa</p><p class="ab an">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ??</p><p class="use">Headlines, the marks, the quotes. Always capitals, leading at 86%, tight.</p></div>
+   <div class="ty rv d1"><p class="mono">Second voice · Futura</p><p class="aa fu">Aa</p><p class="ab fu">Medium for reading, Bold for subheads and the signature.</p><p class="use">Everything that explains: line-ups, times, captions longer than a line.</p></div>
+   <div class="ty rv d2"><p class="mono">Captions · DM Mono</p><p class="aa mo">Aa</p><p class="ab mo">SAT 14 NOV · 22:00 · MAIN STAGE</p><p class="use">Times, places, credits, the small print. Capitals, open tracking.</p></div>
+  </div>
+  <div class="spec rv"><p class="an">WHAT DID WE JUST DANCE TO??</p><p class="fu">Three decades, seven stages, one night. Sing along, dance badly, take the taxi home.</p><p class="mono">80s · 90s · 2000s · A nostalgia festival by RASA</p></div>
+ </div></section><section class="sec dark col" id="colour"><p class="lab mono"><span>10</span>Colour</p>
+ <div class="wrap">
+  <h2 class="rv">Pink on maroon, always the same two.</h2>
+  <div class="pal"><div class="sw mar rv" style="--k:0"><b>Afterparty</b><span class="mono">#48010F<br>RGB 72 · 1 · 15</span></div><div class="sw pk rv" style="--k:1"><b>Dance floor</b><span class="mono">#FF0A84<br>RGB 255 · 10 · 132</span></div><div class="sw fl rv" style="--k:2"><b>Flash</b><span class="mono">#F4F1EC<br>RGB 244 · 241 · 236</span></div><div class="sw blk rv" style="--k:3"><b>Blackout</b><span class="mono">#0B0B0B<br>RGB 11 · 11 · 11</span></div><div class="sw bl rv" style="--k:4"><b>Blush</b><span class="mono">#FFC3DC<br>RGB 255 · 195 · 220</span></div></div>
+  <p class="mono rv dose-l">Colour in doses</p>
+  <div class="dose rv"><i class="mar" style="flex:55">Afterparty 55</i><i class="pk" style="flex:28">Dance floor 28</i><i class="fl" style="flex:10">10</i><i class="blk" style="flex:5"></i><i class="bl" style="flex:2"></i></div>
+  <div class="combos"><div class="tile mar rv" style="--k:0"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><span class="mono">Master</span></div><div class="tile pk rv" style="--k:1"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><span class="mono">Reverse</span></div><div class="tile blk rv" style="--k:2"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><span class="mono">Night</span></div><div class="tile fl rv" style="--k:3"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><span class="mono">Daylight</span></div></div>
+ </div></section><section class="sec mar posters" id="posters"><p class="lab mono"><span>11</span>Posters</p>
+ <div class="wrap">
+  <h2 class="rv">A series that writes itself after every night.</h2>
+  <p class="lead rv d1">Quote posters for the streets and the stories, photo posters for the line-up. Set in real type over real photos.</p>
+  <div class="pgrid"><div class="post rv mar" style="--k:0"><p class="pt mono"><span>The Good Years</span><span>80s · 90s · 2000s</span></p><div class="q pq"><span class="ql">WHAT DID</span><span class="pill "><img src="assets/id/e1.jpg" alt="" class=on></span><span class="ql">WE JUST</span><span class="ql">DANCE TO??</span></div><p class="pb mono"><span>Sat 14 Nov · RASA</span><span>#TheGoodYears</span></p></div><div class="post rv pk" style="--k:1"><p class="pt mono"><span>The Good Years</span><span>80s · 90s · 2000s</span></p><div class="q pq"><span class="ql">WHO&#x27;S</span><span class="pill "><img src="assets/id/e3.jpg" alt="" class=on></span><span class="ql">DRIVING??</span></div><p class="pb mono"><span>Sat 14 Nov · RASA</span><span>#TheGoodYears</span></p></div><div class="post rv photo mar" style="--k:2"><img class="" src="assets/r8j/s6.jpg" alt="" loading="lazy"><div class="pov"><span class="mast pm"><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><span class="pill txt qp">CAN WE GO BACK??</span></div></div><div class="post rv blk" style="--k:3"><p class="pt mono"><span>The Good Years</span><span>80s · 90s · 2000s</span></p><div class="q pq"><span class="ql">WAS THAT</span><span class="pill "><img src="assets/id/e2.jpg" alt="" class=on></span><span class="ql">1999??</span></div><p class="pb mono"><span>Sat 14 Nov · RASA</span><span>#TheGoodYears</span></p></div><div class="post rv photo pk" style="--k:4"><img class="" src="assets/r8j/h14.jpg" alt="" loading="lazy"><div class="pov"><span class="mast pm"><span class="the">THE</span><span class="mg"><span class="mw">GOOD</span> YEARS</span></span><span class="pill txt qp">IS THIS THE REMIX??</span></div></div><div class="post rv fl" style="--k:5"><p class="pt mono"><span>The Good Years</span><span>80s · 90s · 2000s</span></p><div class="q pq"><span class="ql">ONE MORE</span><span class="pill "><img src="assets/id/m1.jpg" alt="" class=on></span><span class="ql">SONG??</span></div><p class="pb mono"><span>Sat 14 Nov · RASA</span><span>#TheGoodYears</span></p></div></div>
+ </div></section><section class="sec flush world" id="world"><img class="hero" src="assets/r8j/w2.jpg" alt="" loading="lazy"><p class="mono cap">Out in the world · drafts, to be designed</p></section>
+<section class="sec dark world2"><p class="lab mono"><span>12</span>Out in the world</p>
+ <div class="wrap"><h2 class="rv">On walls, screens, wrists and cups.</h2>
+ <div class="wgrid"><figure class="rv" style="--k:0"><img class="" src="assets/r8j/w6.jpg" alt="" loading="lazy"></figure><figure class="rv" style="--k:1"><img class="" src="assets/r8j/w1.jpg" alt="" loading="lazy"></figure><figure class="rv" style="--k:2"><img class="" src="assets/r8j/w5.jpg" alt="" loading="lazy"></figure></div>
+ <div class="wgrid p4"><figure class="rv" style="--k:0"><img class="" src="assets/r8j/w7.jpg" alt="" loading="lazy"></figure><figure class="rv" style="--k:1"><img class="" src="assets/r8j/w4.jpg" alt="" loading="lazy"></figure><figure class="rv" style="--k:2"><img class="" src="assets/r8j/w9.jpg" alt="" loading="lazy"></figure><figure class="rv" style="--k:3"><img class="" src="assets/r8j/w3.jpg" alt="" loading="lazy"></figure></div></div></section><section class="sec flash social" id="social"><p class="lab mono"><span>13</span>Instagram</p>
+ <div class="wrap">
+  <h2 class="rv">A feed you can read from across the room.</h2>
+  <p class="lead rv d1">Three kinds of post take turns: the quote, the photo with its window, the mark with the word of the week. Stories count down, ask and sell.</p>
+  <div class="phone rv d1">
+   <div class="ighead"><div class="av"><span class="blk2">TGY</span></div><div><p class="fu b">thegoodyears</p><p class="mono">24 posts</p></div></div>
+   <p class="igbio fu"><b>The Good Years</b><br>80s · 90s · 2000s. A nostalgia festival by RASA.<br>What did we just dance to??</p>
+   <div class="hl"><span><i class="mar">??</i><b class="mono">Quotes</b></span><span><i class="pk">14.11</i><b class="mono">Date</b></span><span><i class="blk">TGY</i><b class="mono">Tickets</b></span><span><i class="fl">★</i><b class="mono">Stages</b></span><span><i class="mar">99</i><b class="mono">Archive</b></span></div>
+   <div class="feed"><div class="ig mar"><div class="q iq"><span class="ql">WHAT DID</span><span class="pill "><img src="assets/id/e1.jpg" alt="" class=on></span><span class="ql">WE JUST</span><span class="ql">DANCE TO??</span></div></div><div class="ig photo"><img class="" src="assets/r8j/s1.jpg" alt="" loading="lazy"><span class="pill txt sm">THE GOOD YEARS</span></div><div class="ig pk"><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">RAVE</span> YEARS</span></span></div><div class="ig pk dt"><p class="mono">Save the date</p><p class="an">14.11</p><span class="pill "><img src="assets/id/e2.jpg" alt="" class=on></span><p class="mono">The Good Years · 80s · 90s · 2000s</p></div><div class="ig blk"><div class="q iq"><span class="ql">WHO&#x27;S</span><span class="pill "><img src="assets/id/e3.jpg" alt="" class=on></span><span class="ql">DRIVING??</span></div></div><div class="ig photo"><img class="" src="assets/r8j/a5.jpg" alt="" loading="lazy"><span class="pill txt sm">POP ROYALTY</span></div><div class="ig photo"><img class="" src="assets/r8j/h14.jpg" alt="" loading="lazy"><span class="pill txt sm">THE RAVE</span></div><div class="ig mar"><span class="stk "><span class="s1">THE</span><span class="s2">PROM</span><span class="s3">YEARS</span><span class="s4">ISSUE 01</span></span></div><div class="ig pk"><div class="q iq"><span class="ql">WAS THAT</span><span class="pill "><img src="assets/id/e2.jpg" alt="" class=on></span><span class="ql">1999??</span></div></div><div class="ig mar lu"><p class="an">LINE-UP??</p><ul class="fu"><li>Sing Along Club</li><li>Pop Royalty</li><li>The Rave</li><li>Prom Night</li><li>Alt Nation</li><li>Roller Rink</li></ul><p class="mono">Sat 14 Nov · RASA</p></div><div class="ig fl"><div class="q iq"><span class="ql">ONE MORE</span><span class="pill "><img src="assets/id/m1.jpg" alt="" class=on></span><span class="ql">SONG??</span></div></div><div class="ig photo"><img class="" src="assets/r8j/d12.jpg" alt="" loading="lazy"><span class="pill txt sm">FLASH</span></div></div>
+  </div>
+  <p class="mono rv stl">Stories</p>
+  <div class="stories"><div class="story blk rv" style="--k:0"><i class="bar"></i><p class="mono">Day 23</p><p class="cd"><span class="slot cdn" data-roll><b class=on>23</b><b>22</b><b>21</b><b>20</b><b>19</b><b>18</b><b>17</b></span><span>DAYS??</span></p></div><div class="story mar rv" style="--k:1"><i class="bar"></i><div class="q sq"><span class="ql">CAN WE</span><span class="pill "><img src="assets/id/e2.jpg" alt="" class=on></span><span class="ql">GO BACK??</span></div></div><div class="story pk rv" style="--k:2"><i class="bar"></i><p class="an pollq">WHAT DID WE JUST DANCE TO??</p><div class="poll"><span>Toxic</span><span>Wannabe</span><span>Mr Brightside</span></div><p class="mono">Tap to vote</p></div><div class="story fl rv" style="--k:3"><i class="bar"></i><span class="mast "><span class="the">THE</span><span class="mg"><span class="mw">PROM</span> YEARS</span></span><p class="fu">Prom Night is back. Corsages at the door.</p></div><div class="story mar rv" style="--k:4"><i class="bar"></i><span class="blk2">TGY</span><span class="pill txt btn">GET TICKETS →</span></div></div>
+ </div></section><footer class="sec mar close" id="end">
+ <div class="q big end"><span class="ql">WHAT DID WE</span><span class="pill cyc" data-cycle><img src="assets/id/e1.jpg" alt="" class=on><img src="assets/id/e2.jpg" alt=""><img src="assets/id/e3.jpg" alt=""><img src="assets/id/e5.jpg" alt=""></span><span class="ql">JUST WATCH??</span></div>
+ <div class="wrap cl">
+  <p class="lead">This is one route taken further, to show how a dynamic identity could work. Tell us what resonates, what does not, and what you would bring in from the other routes. Then we go deep.</p>
+  <p class="links"><a class="btnl" href="presentacion-de-marca.html">← Back to all the routes</a><a class="btnl o" href="brand.html">Open the earlier brand deck</a></p>
+  <p class="mono foot">Preview · drafts, to be designed · brand ID exploration by RemotoLabs for RASA · 2026</p>
+ </div></footer>
+<script>(function(){
+var d=document.documentElement,shot=location.hash==='#all';
+d.classList.add(shot?'shot':'js');
+/* fit each quote line to the width of its block, like the poster */
+function fit(){document.querySelectorAll('.q').forEach(function(q){var cw=q.clientWidth;if(!cw)return;q.querySelectorAll('.ql').forEach(function(l){l.style.fontSize='100px';var w=l.scrollWidth||1;l.style.fontSize=Math.min(100*cw/w,cw*.34)+'px'})})}
+function all(){fit();document.querySelectorAll('.slot').forEach(size)}
+fit();if(document.fonts){document.fonts.ready.then(all)}addEventListener('load',all);
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){fit();document.querySelectorAll('.slot').forEach(size)},120)});
+/* reveal */
+if(!shot){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});
+ var rv=[].slice.call(document.querySelectorAll('.rv'));rv.forEach(function(el){io.observe(el)});
+ var chk=function(){var vh=innerHeight*.95;rv=rv.filter(function(el){if(el.classList.contains('in'))return false;if(el.getBoundingClientRect().top<vh){el.classList.add('in');return false}return true})};
+ addEventListener('scroll',chk,{passive:true});setTimeout(chk,700)}
+/* slots: the word rolls up, the slot resizes so the line stays centred */
+function size(s){var on=s.querySelector('b.on');if(on){s.style.width=on.offsetWidth+'px'}}
+function go(s,n){var bs=s.querySelectorAll('b'),cur=[].indexOf.call(bs,s.querySelector('b.on'));n=(n+bs.length)%bs.length;if(n===cur)return;
+ var o=bs[cur];o.classList.remove('on');o.classList.add('out');setTimeout(function(){o.style.transition='none';o.classList.remove('out');o.offsetWidth;o.style.transition=''},850);
+ bs[n].classList.add('on');size(s)}
+var slots=[].slice.call(document.querySelectorAll('[data-roll]'));slots.forEach(size);
+var vis=new Set();var vo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){vis.add(e.target)}else{vis.delete(e.target)}})});
+slots.forEach(function(s){vo.observe(s)});
+var cyc=[].slice.call(document.querySelectorAll('[data-cycle]'));cyc.forEach(function(p){vo.observe(p)});
+var hold=0,live=document.querySelector('.mast.live .slot');
+if(!shot&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ var t=0;setInterval(function(){t++;
+  slots.forEach(function(s,i){if(!vis.has(s))return;if(s===live&&Date.now()<hold)return;var every=s.classList.contains('cdn')?1:(s.classList.contains('big')?2:2+(i%2));if(t%every)return;var bs=s.querySelectorAll('b');go(s,[].indexOf.call(bs,s.querySelector('b.on'))+1);if(s===live){mark()}});
+  cyc.forEach(function(p){if(!vis.has(p)||t%2)return;var im=p.querySelectorAll('img'),k=[].indexOf.call(im,p.querySelector('img.on'));im[k].classList.remove('on');im[(k+1)%im.length].classList.add('on')});
+ },1000)}
+/* the dynamic-mark demo: pick a word */
+var chips=[].slice.call(document.querySelectorAll('.chips button'));
+function mark(){if(!live)return;var k=[].indexOf.call(live.querySelectorAll('b'),live.querySelector('b.on'));chips.forEach(function(c,i){c.classList.toggle('on',i===k)})}
+chips.forEach(function(c){c.addEventListener('click',function(){hold=Date.now()+6000;go(live,+c.dataset.w);mark()})});
+})();
+</script></body></html>
